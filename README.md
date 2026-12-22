@@ -1,41 +1,48 @@
-# Cobblemon en français : données du jeu (1.8.4)
+# Cobblemon 1.8.4 : toutes les données du jeu, en français et en anglais
 
-Où apparaît chaque Pokémon dans Cobblemon, comment il s'appelle en français et en anglais, de quelle couleur est son shiny, lesquels se montent, et quels mods vont avec la 1.8.4. Cinq tables CSV, pour les joueurs, les bots Discord, les tableurs et les sites.
+Où apparaît chaque Pokémon, ce qu'il lâche, les recettes, les CT, les habitats, les montures, les noms et les mods qui vont avec la 1.8.4. Des tableurs Excel et des tables CSV, pour les joueurs, les bots Discord, les tableurs et les sites.
 
-*English summary below. Where does a Pokémon spawn? [spawns-cobblemon-1.8.4-fr-en.csv](spawns-cobblemon-1.8.4-fr-en.csv), one sentence per line, in English and French. Looking for mods that work with Cobblemon 1.8.4? [Check your mods folder](https://pokerayou.academy/en/cobblemon-mod-checker/) in your browser, or open the [CSV list](cobblemon-1.8.4-mods.csv).*
+**English:** where every Pokémon spawns, what it drops, crafting recipes, TMs, habitats, rides, names and compatible mods for Cobblemon 1.8.4. Excel workbooks and CSV files. [Jump to the English part](#in-english).
 
-## Les fichiers
+## Les fichiers · The files
 
-| Fichier | Contenu |
-|---|---|
-| [`spawns-cobblemon-1.8.4-fr-en.csv`](spawns-cobblemon-1.8.4-fr-en.csv) | Où, quand et comment vient chacun des 876 Pokémon sauvages, en une phrase, en français et en anglais : vrais biomes de Minecraft, heure, météo, hauteur, bloc ou structure, rareté, niveaux (1 495 lignes) |
-| [`apparitions-cobblemon-1.8.4-fr.csv`](apparitions-cobblemon-1.8.4-fr.csv) | Les mêmes apparitions, règle par règle (7 411 règles, étiquettes de biomes du mod) : rareté, biomes, biomes exclus, niveaux, position (sol, surface de l'eau, pêche…), moment, conditions (hauteur, météo, blocs, structures), Poké Snack, hordes |
-| [`pokemon-cobblemon-noms-fr-en.csv`](pokemon-cobblemon-noms-fr-en.csv) | 1 023 espèces : numéro, nom français, nom anglais, nom à taper dans les commandes, types, génération, présence dans Cobblemon 1.8.4, ce que le shiny change |
-| [`montures-cobblemon-1.8.4-fr.csv`](montures-cobblemon-1.8.4-fr.csv) | Les 95 Pokémon montables, une ligne par milieu (air, terre, eau) : style, places, cinq statistiques au minimum et au maximum, vitesse en blocs par seconde |
-| [`cobblemon-1.8.4-mods.csv`](cobblemon-1.8.4-mods.csv) | Les 170 mods Cobblemon les plus téléchargés de Modrinth, comparés au code de Cobblemon 1.8.4 : version, date, résultat pour Fabric et NeoForge, ce qui coince, que faire (en français et en anglais) |
+| Français | English | Contenu · What's inside |
+|---|---|---|
+| [Tableur Excel](cobblemon-1.8.4-tableur.xlsx) | [Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx) | Toutes les tables dans un seul fichier, avec des filtres · every table in one file, with filters |
+| [Apparitions](fr/cobblemon-1.8.4-apparitions.csv) | [Spawns](en/cobblemon-1.8.4-spawns.csv) | Les 5 176 règles du mod, une ligne par Pokémon (8 716 lignes) · the mod's 5,176 spawn rules, one row per Pokémon (8,716 rows) |
+| [Où et quand, en une phrase](spawns-cobblemon-1.8.4-fr-en.csv) | [Where and when, in one sentence](spawns-cobblemon-1.8.4-fr-en.csv) | Les 876 Pokémon sauvages : biomes, heure, météo, hauteur, niveaux (1 495 lignes) · all 876 wild Pokémon: biomes, time, weather, height, levels (1,495 rows) |
+| [Butins](fr/cobblemon-1.8.4-butins.csv) | [Drops](en/cobblemon-1.8.4-drops.csv) | Ce que chaque Pokémon lâche · what each Pokémon drops |
+| [Recettes](fr/cobblemon-1.8.4-recettes.csv) | [Recipes](en/cobblemon-1.8.4-recipes.csv) | Établi, marmite, four, alambic, table de forge · crafting table, campfire pot, furnace, brewing stand, smithing table |
+| [CT](fr/cobblemon-1.8.4-ct.csv) | [TMs](en/cobblemon-1.8.4-tms.csv) | Les 334 CT : recette, comment la débloquer, un Pokémon sauvage qui la débloque · all 334 TMs: recipe, how to unlock it, a wild Pokémon that unlocks it |
+| [Habitats](fr/cobblemon-1.8.4-habitats.csv) | [Habitats](en/cobblemon-1.8.4-habitats.csv) | Les 51 habitats de la 1.8 et leurs Pokémon · the 51 habitats added in 1.8 and their Pokémon |
+| [Montures](fr/cobblemon-1.8.4-montures.csv) | [Rides](en/cobblemon-1.8.4-rides.csv) | Les 95 Pokémon montables : milieu, places, statistiques, vitesse · the 95 rideable Pokémon: land, air or water, seats, stats, speed |
+| [Noms](fr/cobblemon-1.8.4-noms.csv) | [Names](en/cobblemon-1.8.4-names.csv) | Nom français, nom anglais, nom à taper dans les commandes · French name, English name, command name |
+| [Noms et shiny](pokemon-cobblemon-noms-fr-en.csv) | | 1 023 espèces, avec ce que le shiny change (en français) · French-language list of what each shiny changes |
+| [Mods](cobblemon-1.8.4-mods.csv) | [Mods](cobblemon-1.8.4-mods.csv) | Les 170 mods Cobblemon les plus téléchargés de Modrinth, comparés au code de la 1.8.4 · the 170 most downloaded Cobblemon mods on Modrinth, compared with the 1.8.4 code |
 
-Encodage UTF-8, séparateur virgule. Dans une cellule, plusieurs valeurs sont séparées par ` | `.
+UTF-8, séparateur virgule · UTF-8, comma-separated.
 
 ## Ce qu'il faut savoir
 
-- Les données viennent du jar de Cobblemon 1.8.4 pour Minecraft 1.21.1, sans aucun addon. Les règles réservées aux biomes d'autres mods ne sont pas reprises. Sur un serveur ou dans un modpack, un datapack peut tout changer.
-- `spawns-cobblemon-1.8.4-fr-en.csv` : un script tire ces phrases des règles du mod, puis un second, écrit à part, relit chaque phrase face aux fichiers. « près de béton » veut dire un bloc de béton à 4 blocs au plus ; « tout l'Overworld » exclut presque toujours les Abîmes. Les niveaux sont ceux de l'espèce, toutes lignes confondues.
-- **Correction du 22 décembre 2026** dans la table règle par règle : la colonne `zones` disait « près des constructions » pour « près de blocs de béton », « à la cime des arbres » pour « au sol ou dans les arbres », « dans des épaves » pour « dans le noir complet, sur un sol construit ». Si tu l'as téléchargée avant, reprends-la.
-- `rarete` : ce sont les catégories du jeu (commun, peu commun, rare, ultra-rare), et `alpha` pour les Pokémon Baron (« alpha » en anglais). Aucune probabilité n'est donnée.
-- « sous terre » : la règle demande peu de lumière du ciel. `avec_poke_snack` = oui : la règle ne vaut qu'autour d'un Poké Snack posé ; toutes les autres valent dans la nature et autour d'un Poké Snack.
-- Montures : une espèce compte comme montable si elle a au moins un siège et un comportement, comme dans le code du jeu. 28 autres espèces ont un bloc de monte vide et ne se montent pas. Les vitesses sont calculées depuis les réglages du mod, pas chronométrées ; « pointe » = piqué ou boost ; au sol, une case vide veut dire que la monture marche sans sprinter.
-- Mods : chaque fichier est comparé au code de Cobblemon 1.8.4 (relevé du 22 décembre 2026), sans y jouer. « compatible » : il accepte la 1.8.4 et tout le code de Cobblemon qu'il appelle existe encore. « peut planter » : il démarre, puis appelle du code qui a disparu. Pour 31 mods connus, les dernières colonnes donnent leur dernière version d'avant Cobblemon 1.8 et son résultat.
-- Les Pokémon légendaires n'ont aucune règle d'apparition dans Cobblemon seul : ils ne figurent donc pas dans la première table.
+- Les données viennent du jar de Cobblemon 1.8.4 pour Minecraft 1.21.1, sans addon. Sur un serveur ou dans un modpack, un datapack peut tout changer.
+- **Apparitions.** La colonne « Mod nécessaire » dit quelles lignes ne servent qu'avec un mod de biomes : filtre-la sur les cases vides pour jouer avec Cobblemon seul. Dans une horde, le niveau est celui du Pokémon de la ligne, pas de toute la horde. Un Baron, lui, suit le niveau de ton Pokémon le plus fort.
+- **Formes.** « Aspect de Galar », « de Hisui » ou « d'Alola » : le Pokémon a son apparence normale, mais il évolue en forme de cette région.
+- **Rareté.** Ce sont les catégories du jeu (commun, peu commun, rare, ultra-rare, et « boss » pour les Barons). Aucune probabilité n'est donnée.
+- **Légendaires.** Aucun n'a de règle d'apparition dans Cobblemon seul, pas plus que les fabuleux, les Ultra-Chimères et les Pokémon Paradoxe : ils ne figurent donc pas dans la table.
+- **Mods.** Chaque fichier est comparé au code, sans y jouer. « compatible » : il accepte la 1.8.4 et tout ce qu'il appelle existe encore. « peut planter » : il démarre, puis appelle du code qui a disparu.
+- **Montures.** Les vitesses sont calculées depuis les réglages du mod, pas chronométrées en jeu.
+
+**Corrections du 22 décembre 2026.** L'ancienne table `apparitions-cobblemon-1.8.4-fr.csv` donnait à 255 Pokémon le niveau maximum de toute leur horde (Bulbizarre jusqu'à 53, au lieu de 32) et nommait mal trois zones. Elle est remplacée par la table des apparitions ci-dessus : reprends-la si tu l'avais téléchargée. Dans la liste des mods, Cobblemon Quests 1.2.0 et Wiki Cobblemon 1.4.0b passent de « compatible » à « peut planter ».
 
 ## Les mêmes données, plus lisibles
 
-- [Où trouver chaque Pokémon dans Cobblemon](https://pokerayou.academy/guides/apparitions-cobblemon/) : la table des spawns, avec recherche par nom, biome, rareté et type.
-- [Pokédex Cobblemon en français](https://pokerayou.academy/pokedex/) : une carte par Pokémon, avec filtres.
-- [Spawns de notre serveur](https://pokerayou.academy/pokedex/ou-trouver/) : recherche par biome, heure et météo.
-- [Tous les shiny en images](https://pokerayou.academy/pokedex/shiny/), rendus avec les modèles du jeu.
-- [Monter et voler sur un Pokémon](https://pokerayou.academy/guides/monture-cobblemon/) : touches, montures les plus rapides, améliorations.
-- [Vérifier son dossier mods](https://pokerayou.academy/outils/verificateur-de-mods/) : dépose tes mods, l'outil dit lesquels ne vont pas avec Cobblemon 1.8.4. Rien n'est envoyé.
-- [Guides Cobblemon en français](https://pokerayou.academy/guides/) : évolutions, Balls, fossiles, reproduction, légendaires.
+- [Où trouver chaque Pokémon](https://pokerayou.academy/guides/apparitions-cobblemon/), avec recherche par nom et par biome
+- [Le tableur et ses explications](https://pokerayou.academy/donnees/)
+- [Tous les crafts, grille par grille](https://pokerayou.academy/crafts/)
+- [Ce que lâche chaque Pokémon](https://pokerayou.academy/guides/butin-pokemon-cobblemon/)
+- [Les 51 habitats en images](https://pokerayou.academy/pokedex/habitats/)
+- [Vérifier son dossier mods](https://pokerayou.academy/outils/verificateur-de-mods/) : l'outil dit lesquels ne vont pas avec Cobblemon 1.8.4. Rien n'est envoyé.
+- [Tous les guides en français](https://pokerayou.academy/guides/)
 
 Données préparées par l'équipe de [PokéNyle](https://pokerayou.academy/), serveur Minecraft Cobblemon français, gratuit. Projet indépendant, non affilié à l'équipe de Cobblemon, à Mojang, à Nintendo ni à The Pokémon Company.
 
@@ -43,20 +50,19 @@ Une erreur ? Ouvre une *issue* avec le nom du Pokémon ou du mod et la ligne con
 
 ## In English
 
-**Cobblemon 1.8.4 mod compatibility**
+- Everything is read from the files of Cobblemon 1.8.4 for Minecraft 1.21.1, with no addon. A server or a modpack can change any of it with a datapack.
+- **Spawns.** The "Needs a mod" column marks the rows that only matter with a biome mod: keep the empty cells to play with Cobblemon alone. In a herd, the level is the one of that Pokémon, not of the whole herd. An Alpha follows the level of your strongest Pokémon.
+- **Forms.** "Galar Bias", "Hisui Bias" and "Alola Bias" look like the normal Pokémon, but evolve into the form of that region.
+- **Legendaries**, mythicals, Ultra Beasts and Paradox Pokémon have no spawn rule in Cobblemon alone, so they are not listed.
+- **Rarity** is the game's own bucket (common, uncommon, rare, ultra-rare, and "boss" for Alphas). No probability is given.
+- **Mods.** Each file is compared with the Cobblemon code, not played. "compatible" means that it accepts 1.8.4 and that everything it calls still exists; "may crash" means that it starts, then calls code that is gone.
+- Ride speeds are computed from the mod's settings, not timed in game.
 
-- `cobblemon-1.8.4-mods.csv`: the 170 most downloaded Cobblemon mods on Modrinth, compared with the code of Cobblemon 1.8.4: version, date, result on Fabric and NeoForge, what breaks and what to do (English and French). For 31 well-known mods, the last columns give their last version from before Cobblemon 1.8 and its result.
-- [Cobblemon mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/): the same check on your own mods folder, in your browser. Nothing is uploaded.
+**Easier to read:** [every spawn location](https://pokerayou.academy/en/cobblemon-spawn-locations/) · [the spreadsheet explained](https://pokerayou.academy/en/cobblemon-spreadsheet/) · [crafting recipes with their grids](https://pokerayou.academy/en/cobblemon-crafting-recipes/) · [drops](https://pokerayou.academy/en/cobblemon-drops/) · [TM recipes](https://pokerayou.academy/en/cobblemon-tm-recipes/) · [mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/)
 
-**Where every Pokémon spawns**
+**Fixed on December 22, 2026.** The first spawn table gave 255 Pokémon the maximum level of their whole herd: use the new one above. In the mod list, Cobblemon Quests 1.2.0 and Wiki Cobblemon 1.4.0b go from "works" to "may crash".
 
-- `spawns-cobblemon-1.8.4-fr-en.csv`: all 876 wild Pokémon, one plain sentence per way to spawn, in English and French: real Minecraft biomes, time, weather, height, nearby block or structure, rarity bucket and levels (1,495 rows). A script writes the sentences from the mod's own rules; a second, separate script checks each one against the files.
-
-**French-language reference data**, read from the mod files:
-
-- `apparitions-cobblemon-1.8.4-fr.csv`: 7,411 spawn rules for 876 species (rarity bucket, biomes, levels, position, time, conditions, Poké Snack, herds). Labels are in French, species names in French and English. Three labels of the `zones` column were wrong and were fixed on December 22, 2026.
-- `pokemon-cobblemon-noms-fr-en.csv`: 1,023 species with French name, English name, command name, types, generation, and what the shiny version changes.
-- `montures-cobblemon-1.8.4-fr.csv`: the 95 rideable Pokémon, one row per environment (air, land, water): style, seats, the five ride stats (min and max), speed in blocks per second (computed from the mod settings, not timed in game).
+Found a mistake? Open an issue with the name of the Pokémon or the mod.
 
 ## Licence
 

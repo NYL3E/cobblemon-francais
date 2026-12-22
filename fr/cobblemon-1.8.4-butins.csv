@@ -1,0 +1,2241 @@
+﻿N°,Pokémon,Objet,Souvent ou parfois,Au plus,Où,Apparaît dans la nature,Identifiant
+1,Bulbizarre,Graines de pastèque,souvent,1,,oui,minecraft:melon_seeds
+1,Bulbizarre,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+2,Herbizarre,Graines de pastèque,souvent,2,,oui,minecraft:melon_seeds
+2,Herbizarre,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+3,Florizarre,Graines de pastèque,souvent,3,,oui,minecraft:melon_seeds
+3,Florizarre,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+4,Salamèche,Poudre de Blaze,souvent,1,,oui,minecraft:blaze_powder
+4,Salamèche,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+5,Reptincel,Poudre de Blaze,souvent,2,,oui,minecraft:blaze_powder
+5,Reptincel,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+6,Dracaufeu,Poudre de Blaze,souvent,3,,oui,minecraft:blaze_powder
+6,Dracaufeu,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+7,Carapuce,Écaille de tortue,souvent,1,,oui,minecraft:turtle_scute
+7,Carapuce,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+8,Carabaffe,Écaille de tortue,souvent,2,,oui,minecraft:turtle_scute
+8,Carabaffe,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+9,Tortank,Écaille de tortue,souvent,3,,oui,minecraft:turtle_scute
+9,Tortank,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+10,Chenipan,Ficelle,souvent,1,,oui,minecraft:string
+10,Chenipan,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+11,Chrysacier,Ficelle,souvent,2,,oui,minecraft:string
+11,Chrysacier,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+12,Papilusion,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+12,Papilusion,Poudre Argentée,parfois,1,,oui,cobblemon:silver_powder
+12,Papilusion,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+13,Aspicot,Ficelle,souvent,1,,oui,minecraft:string
+13,Aspicot,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+14,Coconfort,Ficelle,souvent,2,,oui,minecraft:string
+14,Coconfort,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+15,Dardargnan,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+15,Dardargnan,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+15,Dardargnan,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+16,Roucool,Plume,souvent,1,,oui,minecraft:feather
+16,Roucool,Poulet cru,souvent,1,,oui,minecraft:chicken
+16,Roucool,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+17,Roucoups,Plume,souvent,2,,oui,minecraft:feather
+17,Roucoups,Poulet cru,souvent,1,,oui,minecraft:chicken
+17,Roucoups,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+17,Roucoups,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+18,Roucarnage,Plume,souvent,3,,oui,minecraft:feather
+18,Roucarnage,Poulet cru,souvent,1,,oui,minecraft:chicken
+18,Roucarnage,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+18,Roucarnage,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+19,Rattata,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+19,Rattata,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+19,Rattata d’Alola,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+19,Rattata d’Alola,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+20,Rattatac,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+20,Rattatac,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+20,Rattatac d’Alola,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+20,Rattatac d’Alola,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+21,Piafabec,Plume,souvent,1,,oui,minecraft:feather
+21,Piafabec,Poulet cru,souvent,1,,oui,minecraft:chicken
+21,Piafabec,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+21,Piafabec,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+22,Rapasdepic,Plume,souvent,2,,oui,minecraft:feather
+22,Rapasdepic,Poulet cru,souvent,1,,oui,minecraft:chicken
+22,Rapasdepic,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+22,Rapasdepic,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+23,Abo,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+24,Arbok,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+25,Pikachu,Balle Lumière,parfois,1,,oui,cobblemon:light_ball
+25,Pikachu,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+25,Pikachu,Pierre Foudre,parfois,1,,oui,cobblemon:thunder_stone
+26,Raichu,Balle Lumière,parfois,1,,oui,cobblemon:light_ball
+26,Raichu,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+26,Raichu,Pierre Foudre,parfois,1,,oui,cobblemon:thunder_stone
+27,Sabelette,Écaille de tatou,souvent,1,,oui,minecraft:armadillo_scute
+27,Sabelette,Accro Griffe,parfois,1,,oui,cobblemon:grip_claw
+27,Sabelette,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+27,Sabelette,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+27,Sabelette d’Alola,Écaille de tatou,souvent,1,,oui,minecraft:armadillo_scute
+27,Sabelette d’Alola,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+27,Sabelette d’Alola,Accro Griffe,parfois,1,,oui,cobblemon:grip_claw
+27,Sabelette d’Alola,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+28,Sablaireau,Écaille de tatou,souvent,2,,oui,minecraft:armadillo_scute
+28,Sablaireau,Accro Griffe,parfois,1,,oui,cobblemon:grip_claw
+28,Sablaireau,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+28,Sablaireau,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+28,Sablaireau d’Alola,Écaille de tatou,souvent,2,,oui,minecraft:armadillo_scute
+28,Sablaireau d’Alola,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+28,Sablaireau d’Alola,Accro Griffe,parfois,1,,oui,cobblemon:grip_claw
+28,Sablaireau d’Alola,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+29,Nidoran♀,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+29,Nidoran♀,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+30,Nidorina,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+30,Nidorina,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+31,Nidoqueen,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+31,Nidoqueen,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+32,Nidoran♂,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+32,Nidoran♂,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+33,Nidorino,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+33,Nidorino,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+34,Nidoking,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+34,Nidoking,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+35,Mélofée,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+35,Mélofée,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+35,Mélofée,Pierre Lune,parfois,1,,oui,cobblemon:moon_stone
+36,Mélodelfe,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+36,Mélodelfe,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+36,Mélodelfe,Pierre Lune,parfois,1,,oui,cobblemon:moon_stone
+37,Goupix,Baies sucrées,souvent,3,,oui,minecraft:sweet_berries
+37,Goupix,Charbon de bois,parfois,1,,oui,minecraft:charcoal
+37,Goupix,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+37,Goupix d’Alola,Boule de neige,souvent,1,,oui,minecraft:snowball
+37,Goupix d’Alola,Baies sucrées,souvent,3,,oui,minecraft:sweet_berries
+37,Goupix d’Alola,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+38,Feunard,Baies sucrées,souvent,4,,oui,minecraft:sweet_berries
+38,Feunard,Charbon de bois,parfois,1,,oui,minecraft:charcoal
+38,Feunard,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+38,Feunard d’Alola,Boule de neige,souvent,2,,oui,minecraft:snowball
+38,Feunard d’Alola,Baies sucrées,souvent,4,,oui,minecraft:sweet_berries
+38,Feunard d’Alola,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+39,Rondoudou,Ballon,parfois,1,,oui,cobblemon:air_balloon
+39,Rondoudou,Pierre Lune,parfois,1,,oui,cobblemon:moon_stone
+39,Rondoudou,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+40,Grodoudou,Ballon,parfois,1,,oui,cobblemon:air_balloon
+40,Grodoudou,Pierre Lune,parfois,1,,oui,cobblemon:moon_stone
+40,Grodoudou,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+41,Nosferapti,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+41,Nosferapti,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+41,Nosferapti,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+42,Nosferalto,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+42,Nosferalto,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+42,Nosferalto,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+43,Mystherbe,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+43,Mystherbe,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+44,Ortide,Fiole de miel,souvent,2,,oui,minecraft:honey_bottle
+44,Ortide,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+44,Ortide,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+45,Rafflesia,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+45,Rafflesia,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+46,Paras,Champignon rouge,souvent,2,,oui,minecraft:red_mushroom
+46,Paras,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+47,Parasect,Champignon rouge,souvent,1,,oui,minecraft:red_mushroom
+47,Parasect,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+48,Mimitoss,Ficelle,souvent,1,,oui,minecraft:string
+48,Mimitoss,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+49,Aéromite,Ficelle,souvent,2,,oui,minecraft:string
+49,Aéromite,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+49,Aéromite,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+49,Aéromite,Poudre Argentée,parfois,1,,oui,cobblemon:silver_powder
+50,Taupiqueur,Terre,souvent,1,,oui,minecraft:dirt
+50,Taupiqueur,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+50,Taupiqueur,Pomme de terre,parfois,1,,oui,minecraft:potato
+50,Taupiqueur,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+50,Taupiqueur d’Alola,Terre stérile,souvent,1,,oui,minecraft:coarse_dirt
+50,Taupiqueur d’Alola,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+50,Taupiqueur d’Alola,Pomme de terre,parfois,1,,oui,minecraft:potato
+50,Taupiqueur d’Alola,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+51,Triopikeur,Terre,souvent,2,,oui,minecraft:dirt
+51,Triopikeur,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+51,Triopikeur,Pomme de terre,parfois,1,,oui,minecraft:potato
+51,Triopikeur,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+51,Triopikeur d’Alola,Terre stérile,souvent,2,,oui,minecraft:coarse_dirt
+51,Triopikeur d’Alola,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+51,Triopikeur d’Alola,Pomme de terre,parfois,1,,oui,minecraft:potato
+51,Triopikeur d’Alola,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+52,Miaouss,Pépite d’or,souvent,1,,oui,minecraft:gold_nugget
+52,Miaouss,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+52,Miaouss,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+52,Miaouss d’Alola,Pépite d’or,souvent,1,,oui,minecraft:gold_nugget
+52,Miaouss d’Alola,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+52,Miaouss d’Alola,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+52,Miaouss de Galar,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+52,Miaouss de Galar,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+53,Persian,Pépite d’or,souvent,2,,oui,minecraft:gold_nugget
+53,Persian,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+53,Persian,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+53,Persian d’Alola,Pépite d’or,souvent,2,,oui,minecraft:gold_nugget
+53,Persian d’Alola,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+53,Persian d’Alola,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+54,Psykokwak,Plume,souvent,1,,oui,minecraft:feather
+54,Psykokwak,Poulet cru,souvent,1,,oui,minecraft:chicken
+54,Psykokwak,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+55,Akwakwak,Plume,souvent,2,,oui,minecraft:feather
+55,Akwakwak,Poulet cru,souvent,1,,oui,minecraft:chicken
+55,Akwakwak,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+56,Férosinge,Bandeau Muscle,parfois,1,,oui,cobblemon:muscle_band
+56,Férosinge,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+57,Colossinge,Bandeau Muscle,parfois,1,,oui,cobblemon:muscle_band
+57,Colossinge,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+58,Caninos,Os,souvent,1,,oui,minecraft:bone
+58,Caninos,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+59,Arcanin,Os,souvent,2,,oui,minecraft:bone
+59,Arcanin,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+60,Ptitard,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+60,Ptitard,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+61,Têtarte,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+61,Têtarte,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+62,Tartard,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+62,Tartard,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+63,Abra,Perle de l’Ender,souvent,1,,oui,minecraft:ender_pearl
+63,Abra,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+63,Abra,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+64,Kadabra,Perle de l’Ender,souvent,2,,oui,minecraft:ender_pearl
+64,Kadabra,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+64,Kadabra,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+65,Alakazam,Perle de l’Ender,souvent,3,,oui,minecraft:ender_pearl
+65,Alakazam,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+65,Alakazam,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+66,Machoc,Bandeau,parfois,1,,oui,cobblemon:focus_band
+66,Machoc,Bandeau Muscle,parfois,1,,oui,cobblemon:muscle_band
+66,Machoc,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+67,Machopeur,Bandeau,parfois,1,,oui,cobblemon:focus_band
+67,Machopeur,Bandeau Muscle,parfois,1,,oui,cobblemon:muscle_band
+67,Machopeur,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+68,Mackogneur,Bandeau,parfois,1,,oui,cobblemon:focus_band
+68,Mackogneur,Bandeau Muscle,parfois,1,,oui,cobblemon:muscle_band
+68,Mackogneur,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+69,Chétiflor,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+69,Chétiflor,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+70,Boustiflor,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+70,Boustiflor,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+71,Empiflor,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+71,Empiflor,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+72,Tentacool,Poche d’encre,souvent,3,,oui,minecraft:ink_sac
+72,Tentacool,Poche d’encre luisante,parfois,3,,oui,minecraft:glow_ink_sac
+72,Tentacool,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+73,Tentacruel,Poche d’encre,souvent,4,,oui,minecraft:ink_sac
+73,Tentacruel,Poche d’encre luisante,parfois,4,,oui,minecraft:glow_ink_sac
+73,Tentacruel,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+74,Racaillou,Gravier,souvent,1,,oui,minecraft:gravel
+74,Racaillou,Obsidienne,parfois,1,,oui,cobblemon:black_augurite
+74,Racaillou,Pierre Stase,parfois,1,,oui,cobblemon:everstone
+74,Racaillou,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+74,Racaillou d’Alola,Cuivre brut,souvent,1,,oui,minecraft:raw_copper
+74,Racaillou d’Alola,Pile,parfois,1,,oui,cobblemon:cell_battery
+74,Racaillou d’Alola,Aimant,parfois,1,,oui,cobblemon:magnet
+74,Racaillou d’Alola,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+75,Gravalanch,Gravier,souvent,2,,oui,minecraft:gravel
+75,Gravalanch,Obsidienne,parfois,1,,oui,cobblemon:black_augurite
+75,Gravalanch,Pierre Stase,parfois,1,,oui,cobblemon:everstone
+75,Gravalanch,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+75,Gravalanch d’Alola,Cuivre brut,souvent,2,,oui,minecraft:raw_copper
+75,Gravalanch d’Alola,Pile,parfois,1,,oui,cobblemon:cell_battery
+75,Gravalanch d’Alola,Aimant,parfois,1,,oui,cobblemon:magnet
+75,Gravalanch d’Alola,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+76,Grolem,Gravier,souvent,3,,oui,minecraft:gravel
+76,Grolem,Obsidienne,parfois,1,,oui,cobblemon:black_augurite
+76,Grolem,Pierre Stase,parfois,1,,oui,cobblemon:everstone
+76,Grolem,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+76,Grolem d’Alola,Cuivre brut,souvent,3,,oui,minecraft:raw_copper
+76,Grolem d’Alola,Pile,parfois,1,,oui,cobblemon:cell_battery
+76,Grolem d’Alola,Aimant,parfois,1,,oui,cobblemon:magnet
+76,Grolem d’Alola,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+77,Ponyta,Cuir,souvent,1,,oui,minecraft:leather
+77,Ponyta,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+77,Ponyta,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+77,Ponyta de Galar,Cuir,souvent,1,,oui,minecraft:leather
+77,Ponyta de Galar,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+78,Galopa,Cuir,souvent,2,,oui,minecraft:leather
+78,Galopa,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+78,Galopa,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+78,Galopa de Galar,Cuir,souvent,2,,oui,minecraft:leather
+78,Galopa de Galar,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+79,Ramoloss,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+79,Ramoloss,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+79,Ramoloss,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+79,Ramoloss de Galar,Branche Galanoa,souvent,1,,oui,cobblemon:galarica_nuts
+79,Ramoloss de Galar,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+79,Ramoloss de Galar,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+80,Flagadoss,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+80,Flagadoss,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+80,Flagadoss,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+80,Flagadoss de Galar,Branche Galanoa,souvent,2,,oui,cobblemon:galarica_nuts
+80,Flagadoss de Galar,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+80,Flagadoss de Galar,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+81,Magnéti,Fer brut,souvent,1,,oui,minecraft:raw_iron
+81,Magnéti,Aimant,parfois,1,,oui,cobblemon:magnet
+81,Magnéti,Peau Métal,parfois,1,,oui,cobblemon:metal_coat
+81,Magnéti,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+82,Magnéton,Fer brut,souvent,2,,oui,minecraft:raw_iron
+82,Magnéton,Aimant,parfois,1,,oui,cobblemon:magnet
+82,Magnéton,Peau Métal,parfois,1,,oui,cobblemon:metal_coat
+82,Magnéton,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+83,Canarticho,Plume,souvent,1,,oui,minecraft:feather
+83,Canarticho,Soignon,souvent,1,,oui,cobblemon:medicinal_leek
+83,Canarticho,Poulet cru,souvent,1,,oui,minecraft:chicken
+83,Canarticho,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+83,Canarticho de Galar,Plume,souvent,1,,oui,minecraft:feather
+83,Canarticho de Galar,Soignon,souvent,1,,oui,cobblemon:medicinal_leek
+83,Canarticho de Galar,Poulet cru,souvent,1,,oui,minecraft:chicken
+83,Canarticho de Galar,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+84,Doduo,Plume,souvent,1,,oui,minecraft:feather
+84,Doduo,Poulet cru,souvent,1,,oui,minecraft:chicken
+84,Doduo,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+84,Doduo,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+85,Dodrio,Plume,souvent,2,,oui,minecraft:feather
+85,Dodrio,Poulet cru,souvent,1,,oui,minecraft:chicken
+85,Dodrio,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+85,Dodrio,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+86,Otaria,Morue crue,souvent,1,,oui,minecraft:cod
+86,Otaria,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+86,Otaria,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+87,Lamantine,Morue crue,souvent,2,,oui,minecraft:cod
+87,Lamantine,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+87,Lamantine,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+88,Tadmorv,Boule de slime,souvent,1,,oui,minecraft:slime_ball
+88,Tadmorv,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+88,Tadmorv,Orbe Toxique,parfois,1,,oui,cobblemon:toxic_orb
+89,Grotadmorv,Boule de slime,souvent,2,,oui,minecraft:slime_ball
+89,Grotadmorv,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+89,Grotadmorv,Orbe Toxique,parfois,1,,oui,cobblemon:toxic_orb
+90,Kokiyas,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+90,Kokiyas,Grelot Coque,parfois,1,,oui,cobblemon:shell_bell
+91,Crustabri,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+91,Crustabri,Grelot Coque,parfois,1,,oui,cobblemon:shell_bell
+92,Fantominus,Larme de Ghast,parfois,1,dans le Nether,oui,minecraft:ghast_tear
+92,Fantominus,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+92,Fantominus,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+93,Spectrum,Larme de Ghast,parfois,1,dans le Nether,oui,minecraft:ghast_tear
+93,Spectrum,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+93,Spectrum,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+94,Ectoplasma,Larme de Ghast,parfois,1,dans le Nether,oui,minecraft:ghast_tear
+94,Ectoplasma,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+94,Ectoplasma,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+95,Onix,Roche,souvent,3,,oui,minecraft:stone
+95,Onix,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+95,Onix,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+95,Onix,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+96,Soporifik,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+97,Hypnomade,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+98,Krabby,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+98,Krabby,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+99,Krabboss,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+99,Krabboss,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+100,Voltorbe,Poudre à canon,souvent,1,,oui,minecraft:gunpowder
+100,Voltorbe de Hisui,Poudre à canon,souvent,1,,oui,minecraft:gunpowder
+100,Voltorbe de Hisui,Noigrume Rouge,souvent,1,,oui,cobblemon:red_apricorn
+100,Voltorbe de Hisui,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+101,Électrode,Poudre à canon,souvent,2,,oui,minecraft:gunpowder
+101,Électrode de Hisui,Poudre à canon,souvent,2,,oui,minecraft:gunpowder
+101,Électrode de Hisui,Noigrume Rouge,souvent,2,,oui,cobblemon:red_apricorn
+101,Électrode de Hisui,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+102,Nœunœuf,Œuf,souvent,3,,oui,minecraft:egg
+102,Nœunœuf,Pierre Ovale,parfois,1,,oui,cobblemon:oval_stone
+102,Nœunœuf,Graine Psychique,parfois,1,,oui,cobblemon:psychic_seed
+102,Nœunœuf,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+103,Noadkoko,Œuf,souvent,3,,oui,minecraft:egg
+103,Noadkoko,Pierre Ovale,parfois,1,,oui,cobblemon:oval_stone
+103,Noadkoko,Graine Psychique,parfois,1,,oui,cobblemon:psychic_seed
+103,Noadkoko,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+103,Noadkoko d’Alola,Graine Herbe,parfois,1,,oui,cobblemon:grassy_seed
+103,Noadkoko d’Alola,Pierre Ovale,parfois,1,,oui,cobblemon:oval_stone
+103,Noadkoko d’Alola,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+104,Osselait,Os,souvent,1,,oui,minecraft:bone
+104,Osselait,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+105,Ossatueur,Os,souvent,1,,oui,minecraft:bone
+105,Ossatueur,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+105,Ossatueur d’Alola,Os,souvent,1,,oui,minecraft:bone
+106,Kicklee,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+106,Kicklee,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+107,Tygnon,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+107,Tygnon,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+108,Excelangue,Boule de slime,souvent,1,,oui,minecraft:slime_ball
+108,Excelangue,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+108,Excelangue,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+109,Smogo,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+109,Smogo,Boule Fumée,parfois,1,,oui,cobblemon:smoke_ball
+110,Smogogo,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+110,Smogogo,Boule Fumée,parfois,1,,oui,cobblemon:smoke_ball
+110,Smogogo de Galar,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+110,Smogogo de Galar,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+110,Smogogo de Galar,Boule Fumée,parfois,1,,oui,cobblemon:smoke_ball
+111,Rhinocorne,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+111,Rhinocorne,Protecteur,parfois,1,,oui,cobblemon:protector
+112,Rhinoféros,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+112,Rhinoféros,Protecteur,parfois,1,,oui,cobblemon:protector
+113,Leveinard,Œuf,parfois,1,,oui,minecraft:egg
+113,Leveinard,Œuf Chance,parfois,1,,oui,cobblemon:lucky_egg
+113,Leveinard,Pierre Ovale,parfois,1,,oui,cobblemon:oval_stone
+114,Saquedeneu,Lianes,souvent,1,,oui,minecraft:vine
+114,Saquedeneu,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+115,Kangourex,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+116,Hypotrempe,Poche d’encre,souvent,1,,oui,minecraft:ink_sac
+116,Hypotrempe,Éclat de prismarine,souvent,1,,oui,minecraft:prismarine_shard
+116,Hypotrempe,Écaille Draco,parfois,1,,oui,cobblemon:dragon_scale
+117,Hypocéan,Poche d’encre,souvent,2,,oui,minecraft:ink_sac
+117,Hypocéan,Éclat de prismarine,souvent,2,,oui,minecraft:prismarine_shard
+117,Hypocéan,Écaille Draco,parfois,1,,oui,cobblemon:dragon_scale
+118,Poissirène,Saumon cru,souvent,1,,oui,minecraft:salmon
+118,Poissirène,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+118,Poissirène,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+118,Poissirène,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+119,Poissoroy,Saumon cru,souvent,1,,oui,minecraft:salmon
+119,Poissoroy,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+119,Poissoroy,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+119,Poissoroy,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+122,M. Mime,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+122,M. Mime,Lumargile,parfois,1,,oui,cobblemon:light_clay
+122,M. Mime de Galar,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+123,Insécateur,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+124,Lippoutou,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+125,Élektek,Poudre de redstone,souvent,2,,oui,minecraft:redstone
+125,Élektek,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+125,Élektek,Électriseur,parfois,1,,oui,cobblemon:electirizer
+126,Magmar,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+126,Magmar,Magmariseur,parfois,1,,oui,cobblemon:magmarizer
+126,Magmar,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+127,Scarabrute,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+128,Tauros,Cuir,souvent,2,,oui,minecraft:leather
+128,Tauros,Bœuf cru,souvent,3,,oui,minecraft:beef
+129,Magicarpe,Saumon cru,souvent,1,,oui,minecraft:salmon
+129,Magicarpe,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+129,Magicarpe,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+130,Léviator,Saumon cru,souvent,1,,oui,minecraft:salmon
+130,Léviator,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+130,Léviator,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+131,Lokhlass,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+131,Lokhlass,Cœur de la mer,parfois,1,,oui,minecraft:heart_of_the_sea
+131,Lokhlass,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+131,Lokhlass,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+132,Métamorph,Poudre Vite,souvent,1,,oui,cobblemon:quick_powder
+132,Métamorph,Poudre Métal,parfois,1,,oui,cobblemon:metal_powder
+133,Évoli,Évoluroc,parfois,1,,oui,cobblemon:eviolite
+133,Évoli,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+134,Aquali,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+134,Aquali,Pierre Eau,parfois,1,,oui,cobblemon:water_stone
+135,Voltali,Aimant,parfois,1,,oui,cobblemon:magnet
+135,Voltali,Pierre Foudre,parfois,1,,oui,cobblemon:thunder_stone
+136,Pyroli,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+136,Pyroli,Pierre Feu,parfois,1,,oui,cobblemon:fire_stone
+138,Amonita,Coquille de nautile,souvent,1,,oui,minecraft:nautilus_shell
+138,Amonita,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+139,Amonistar,Coquille de nautile,souvent,1,,oui,minecraft:nautilus_shell
+139,Amonistar,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+140,Kabuto,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+140,Kabuto,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+141,Kabutops,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+141,Kabutops,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+142,Ptéra,Os,souvent,3,,oui,minecraft:bone
+142,Ptéra,Casque Brut,parfois,1,,oui,cobblemon:rocky_helmet
+143,Ronflex,Pomme,souvent,6,,oui,minecraft:apple
+143,Ronflex,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+143,Ronflex,Restes,parfois,1,,oui,cobblemon:leftovers
+144,Artikodin,Plume,souvent,4,,non,minecraft:feather
+144,Artikodin,Glace Éternelle,souvent,1,,non,cobblemon:never_melt_ice
+144,Artikodin,Poulet cru,souvent,1,,non,minecraft:chicken
+144,Artikodin de Galar,Plume,souvent,4,,non,minecraft:feather
+144,Artikodin de Galar,Poulet cru,souvent,1,,non,minecraft:chicken
+144,Artikodin de Galar,Cuillère Tordue,souvent,1,,non,cobblemon:twisted_spoon
+145,Électhor,Plume,souvent,4,,non,minecraft:feather
+145,Électhor,Aimant,souvent,1,,non,cobblemon:magnet
+145,Électhor,Poulet cru,souvent,1,,non,minecraft:chicken
+145,Électhor de Galar,Plume,souvent,4,,non,minecraft:feather
+145,Électhor de Galar,Poulet cru,souvent,1,,non,minecraft:chicken
+145,Électhor de Galar,Griffe Rasoir,souvent,1,,non,cobblemon:razor_claw
+146,Sulfura,Bâton de charbon,souvent,1,,non,cobblemon:charcoal_stick
+146,Sulfura,Poulet rôti,souvent,1,,non,minecraft:cooked_chicken
+146,Sulfura,Plume,souvent,4,,non,minecraft:feather
+146,Sulfura de Galar,Plume,souvent,4,,non,minecraft:feather
+146,Sulfura de Galar,Poulet cru,souvent,1,,non,minecraft:chicken
+146,Sulfura de Galar,Bec Pointu,souvent,1,,non,cobblemon:sharp_beak
+147,Minidraco,Souffle de dragon,souvent,1,,oui,minecraft:dragon_breath
+147,Minidraco,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+147,Minidraco,Écaille Draco,parfois,1,,oui,cobblemon:dragon_scale
+147,Minidraco,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+148,Draco,Souffle de dragon,souvent,2,,oui,minecraft:dragon_breath
+148,Draco,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+148,Draco,Écaille Draco,parfois,1,,oui,cobblemon:dragon_scale
+148,Draco,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+149,Dracolosse,Souffle de dragon,souvent,3,,oui,minecraft:dragon_breath
+149,Dracolosse,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+149,Dracolosse,Écaille Draco,parfois,1,,oui,cobblemon:dragon_scale
+149,Dracolosse,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+150,Mewtwo,Cuillère Tordue,souvent,1,,non,cobblemon:twisted_spoon
+152,Germignon,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+153,Macronium,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+154,Méganium,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+155,Héricendre,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+156,Feurisson,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+157,Typhlosion,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+158,Kaiminus,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+159,Crocrodil,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+160,Aligatueur,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+161,Fouinette,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+161,Fouinette,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+162,Fouinar,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+162,Fouinar,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+163,Hoothoot,Plume,souvent,1,,oui,minecraft:feather
+163,Hoothoot,Poulet cru,souvent,1,,oui,minecraft:chicken
+163,Hoothoot,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+163,Hoothoot,Lunettes Sages,parfois,1,,oui,cobblemon:wise_glasses
+164,Noarfang,Plume,souvent,2,,oui,minecraft:feather
+164,Noarfang,Poulet cru,souvent,1,,oui,minecraft:chicken
+164,Noarfang,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+164,Noarfang,Lunettes Sages,parfois,1,,oui,cobblemon:wise_glasses
+165,Coxy,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+166,Coxyclaque,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+167,Mimigal,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+167,Mimigal,Œil d’araignée,souvent,1,,oui,minecraft:spider_eye
+167,Mimigal,Ficelle,souvent,1,,oui,minecraft:string
+167,Mimigal,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+168,Migalos,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+168,Migalos,Œil d’araignée,souvent,2,,oui,minecraft:spider_eye
+168,Migalos,Ficelle,souvent,2,,oui,minecraft:string
+168,Migalos,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+169,Nostenfer,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+169,Nostenfer,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+169,Nostenfer,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+170,Loupio,Cristaux de prismarine,souvent,1,,oui,minecraft:prismarine_crystals
+170,Loupio,Écaille Océan,parfois,1,,oui,cobblemon:deep_sea_scale
+170,Loupio,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+171,Lanturn,Cristaux de prismarine,souvent,2,,oui,minecraft:prismarine_crystals
+171,Lanturn,Écaille Océan,parfois,1,,oui,cobblemon:deep_sea_scale
+171,Lanturn,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+172,Pichu,Balle Lumière,parfois,1,,oui,cobblemon:light_ball
+172,Pichu,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+172,Pichu,Pierre Foudre,parfois,1,,oui,cobblemon:thunder_stone
+173,Mélo,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+173,Mélo,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+173,Mélo,Pierre Lune,parfois,1,,oui,cobblemon:moon_stone
+174,Toudoudou,Ballon,parfois,1,,oui,cobblemon:air_balloon
+174,Toudoudou,Pierre Lune,parfois,1,,oui,cobblemon:moon_stone
+174,Toudoudou,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+175,Togepi,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+175,Togepi,Œuf Chance,parfois,1,,oui,cobblemon:lucky_egg
+175,Togepi,Pierre Éclat,parfois,1,,oui,cobblemon:shiny_stone
+176,Togetic,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+176,Togetic,Œuf Chance,parfois,1,,oui,cobblemon:lucky_egg
+176,Togetic,Pierre Éclat,parfois,1,,oui,cobblemon:shiny_stone
+177,Natu,Plume,souvent,1,,oui,minecraft:feather
+177,Natu,Poulet cru,souvent,1,,oui,minecraft:chicken
+177,Natu,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+177,Natu,Lunettes Sages,parfois,1,,oui,cobblemon:wise_glasses
+178,Xatu,Plume,souvent,2,,oui,minecraft:feather
+178,Xatu,Poulet cru,souvent,1,,oui,minecraft:chicken
+178,Xatu,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+178,Xatu,Lunettes Sages,parfois,1,,oui,cobblemon:wise_glasses
+179,Wattouat,Mouton cru,souvent,2,,oui,minecraft:mutton
+179,Wattouat,Laine blanche,souvent,2,,oui,minecraft:white_wool
+179,Wattouat,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+180,Lainergie,Mouton cru,souvent,3,,oui,minecraft:mutton
+180,Lainergie,Laine blanche,souvent,1,,oui,minecraft:white_wool
+180,Lainergie,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+181,Pharamp,Mouton cru,souvent,4,,oui,minecraft:mutton
+181,Pharamp,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+182,Joliflor,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+182,Joliflor,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+183,Marill,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+184,Azumarill,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+185,Simularbre,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+185,Simularbre,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+186,Tarpaud,Grelampe verdoyante,souvent,1,,oui,minecraft:verdant_froglight
+186,Tarpaud,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+186,Tarpaud,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+187,Granivol,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+188,Floravol,Pissenlit,souvent,1,,oui,minecraft:dandelion
+188,Floravol,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+189,Cotovol,Laine blanche,souvent,3,,oui,minecraft:white_wool
+189,Cotovol,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+190,Capumain,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+191,Tournegrin,Graines de blé,souvent,1,,oui,minecraft:wheat_seeds
+191,Tournegrin,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+192,Héliatronc,Tournesol,souvent,1,,oui,minecraft:sunflower
+192,Héliatronc,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+193,Yanma,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+193,Yanma,Loupe,parfois,1,,oui,cobblemon:wide_lens
+194,Axoloto,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+194,Axoloto,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+194,Axoloto de Paldea,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+194,Axoloto de Paldea,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+195,Maraiste,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+195,Maraiste,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+196,Mentali,Pierre Soleil,parfois,1,,oui,cobblemon:sun_stone
+196,Mentali,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+197,Noctali,Lunettes Noires,parfois,1,,oui,cobblemon:black_glasses
+197,Noctali,Pierre Lune,parfois,1,,oui,cobblemon:moon_stone
+198,Cornèbre,Plume,souvent,1,,oui,minecraft:feather
+198,Cornèbre,Poulet cru,souvent,1,,oui,minecraft:chicken
+198,Cornèbre,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+199,Roigada,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+199,Roigada,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+199,Roigada,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+199,Roigada de Galar,Branche Galanoa,souvent,3,,oui,cobblemon:galarica_nuts
+199,Roigada de Galar,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+200,Feuforêve,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+200,Feuforêve,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+200,Feuforêve,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+201,Zarbi,Perle de l’Ender,souvent,1,,oui,minecraft:ender_pearl
+202,Qulbutoké,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+203,Girafarig,Cuir,souvent,1,,oui,minecraft:leather
+203,Girafarig,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+203,Girafarig,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+204,Pomdepik,Ficelle,souvent,1,,oui,minecraft:string
+204,Pomdepik,Balle Fer,parfois,1,,oui,cobblemon:iron_ball
+204,Pomdepik,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+205,Foretress,Ficelle,souvent,2,,oui,minecraft:string
+205,Foretress,Balle Fer,parfois,1,,oui,cobblemon:iron_ball
+205,Foretress,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+206,Insolourdo,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+206,Insolourdo,Casque Brut,parfois,1,,oui,cobblemon:rocky_helmet
+207,Scorplane,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+207,Scorplane,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+207,Scorplane,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+207,Scorplane,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+208,Steelix,Fer brut,souvent,4,,oui,minecraft:raw_iron
+208,Steelix,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+208,Steelix,Peau Métal,parfois,1,,oui,cobblemon:metal_coat
+208,Steelix,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+209,Snubbull,Os,souvent,1,,oui,minecraft:bone
+209,Snubbull,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+210,Granbull,Os,souvent,2,,oui,minecraft:bone
+210,Granbull,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+211,Qwilfish,Éclat de prismarine,souvent,1,,oui,minecraft:prismarine_shard
+211,Qwilfish,Poisson-globe,souvent,1,,oui,minecraft:pufferfish
+211,Qwilfish,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+212,Cizayox,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+213,Caratroc,Jus de Baie,souvent,1,,oui,cobblemon:berry_juice
+213,Caratroc,Lichen Lumineux,parfois,1,,oui,cobblemon:luminous_moss
+214,Scarhino,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+215,Farfuret,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+215,Farfuret,Accro Griffe,parfois,1,,oui,cobblemon:grip_claw
+215,Farfuret,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+215,Farfuret,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+215,Farfuret de Hisui,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+215,Farfuret de Hisui,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+215,Farfuret de Hisui,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+216,Teddiursa,Baies sucrées,souvent,3,,oui,minecraft:sweet_berries
+216,Teddiursa,Fiole de miel,parfois,1,,oui,minecraft:honey_bottle
+216,Teddiursa,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+216,Teddiursa,Bloc de Tourbe,parfois,1,,oui,cobblemon:peat_block
+217,Ursaring,Baies sucrées,souvent,4,,oui,minecraft:sweet_berries
+217,Ursaring,Fiole de miel,parfois,1,,oui,minecraft:honey_bottle
+217,Ursaring,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+217,Ursaring,Bloc de Tourbe,parfois,1,,oui,cobblemon:peat_block
+218,Limagma,Crème de magma,souvent,1,,oui,minecraft:magma_cream
+218,Limagma,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+219,Volcaropod,Basalte,souvent,1,,oui,minecraft:basalt
+219,Volcaropod,Crème de magma,souvent,2,,oui,minecraft:magma_cream
+219,Volcaropod,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+220,Marcacrin,Laine marron,souvent,1,,oui,minecraft:brown_wool
+220,Marcacrin,Côtelette de porc crue,souvent,1,,oui,minecraft:porkchop
+220,Marcacrin,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+220,Marcacrin,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+221,Cochignon,Laine marron,souvent,2,,oui,minecraft:brown_wool
+221,Cochignon,Côtelette de porc crue,souvent,2,,oui,minecraft:porkchop
+221,Cochignon,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+221,Cochignon,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+222,Corayon,Lichen Lumineux,parfois,1,,oui,cobblemon:luminous_moss
+222,Corayon,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+222,Corayon de Galar,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+223,Rémoraid,Morue crue,souvent,1,,oui,minecraft:cod
+223,Rémoraid,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+223,Rémoraid,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+224,Octillery,Poche d’encre,souvent,3,,oui,minecraft:ink_sac
+224,Octillery,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+225,Cadoizo,Plume,souvent,2,,oui,minecraft:feather
+225,Cadoizo,Poulet cru,souvent,1,,oui,minecraft:chicken
+225,Cadoizo,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+226,Démanta,Morue crue,souvent,2,,oui,minecraft:cod
+226,Démanta,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+227,Airmure,Peau Métal,parfois,1,,oui,cobblemon:metal_coat
+227,Airmure,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+227,Airmure,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+228,Malosse,Os,souvent,1,,oui,minecraft:bone
+228,Malosse,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+228,Malosse,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+228,Malosse,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+229,Démolosse,Os,souvent,2,,oui,minecraft:bone
+229,Démolosse,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+229,Démolosse,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+229,Démolosse,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+230,Hyporoi,Poche d’encre,souvent,3,,oui,minecraft:ink_sac
+230,Hyporoi,Éclat de prismarine,souvent,3,,oui,minecraft:prismarine_shard
+230,Hyporoi,Écaille Draco,parfois,1,,oui,cobblemon:dragon_scale
+231,Phanpy,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+231,Phanpy,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+232,Donphan,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+232,Donphan,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+232,Donphan,Protecteur,parfois,1,,oui,cobblemon:protector
+233,Porygon2,Améliorator,parfois,1,,oui,cobblemon:upgrade
+234,Cerfrousse,Cuir,souvent,1,,oui,minecraft:leather
+234,Cerfrousse,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+236,Debugant,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+236,Debugant,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+237,Kapoera,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+237,Kapoera,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+238,Lippouti,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+239,Élekid,Poudre de redstone,souvent,1,,oui,minecraft:redstone
+239,Élekid,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+239,Élekid,Électriseur,parfois,1,,oui,cobblemon:electirizer
+240,Magby,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+240,Magby,Magmariseur,parfois,1,,oui,cobblemon:magmarizer
+240,Magby,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+241,Écrémeuh,Cuir,souvent,2,,oui,minecraft:leather
+241,Écrémeuh,Bœuf cru,souvent,3,,oui,minecraft:beef
+241,Écrémeuh,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+242,Leuphorie,Œuf,parfois,1,,oui,minecraft:egg
+242,Leuphorie,Œuf Chance,parfois,1,,oui,cobblemon:lucky_egg
+242,Leuphorie,Pierre Ovale,parfois,1,,oui,cobblemon:oval_stone
+246,Embrylex,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+246,Embrylex,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+247,Ymphect,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+247,Ymphect,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+248,Tyranocif,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+248,Tyranocif,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+249,Lugia,Plume,souvent,4,,non,minecraft:feather
+250,Ho-Oh,Plume,souvent,4,,non,minecraft:feather
+252,Arcko,Bâton,souvent,1,,oui,minecraft:stick
+252,Arcko,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+253,Massko,Bâton,souvent,2,,oui,minecraft:stick
+253,Massko,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+254,Jungko,Bâton,souvent,3,,oui,minecraft:stick
+254,Jungko,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+255,Poussifeu,Plume,souvent,1,,oui,minecraft:feather
+255,Poussifeu,Poulet cru,souvent,1,,oui,minecraft:chicken
+255,Poussifeu,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+256,Galifeu,Plume,souvent,2,,oui,minecraft:feather
+256,Galifeu,Poulet cru,souvent,1,,oui,minecraft:chicken
+256,Galifeu,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+257,Braségali,Plume,souvent,3,,oui,minecraft:feather
+257,Braségali,Poulet cru,souvent,1,,oui,minecraft:chicken
+257,Braségali,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+258,Gobou,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+258,Gobou,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+259,Flobio,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+259,Flobio,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+260,Laggron,Motte d’argile,souvent,3,,oui,minecraft:clay_ball
+260,Laggron,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+261,Medhyèna,Os,souvent,1,,oui,minecraft:bone
+261,Medhyèna,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+261,Medhyèna,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+262,Grahyèna,Os,souvent,2,,oui,minecraft:bone
+262,Grahyèna,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+262,Grahyèna,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+263,Zigzaton,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+263,Zigzaton de Galar,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+264,Linéon,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+264,Linéon de Galar,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+265,Chenipotte,Ficelle,souvent,1,,oui,minecraft:string
+265,Chenipotte,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+266,Armulys,Ficelle,souvent,2,,oui,minecraft:string
+266,Armulys,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+267,Charmillon,Poudre Claire,parfois,1,,oui,cobblemon:bright_powder
+267,Charmillon,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+267,Charmillon,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+268,Blindalys,Ficelle,souvent,2,,oui,minecraft:string
+268,Blindalys,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+269,Papinox,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+269,Papinox,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+269,Papinox,Poudre Argentée,parfois,1,,oui,cobblemon:silver_powder
+270,Nénupiot,Nénuphar,souvent,1,,oui,minecraft:lily_pad
+270,Nénupiot,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+270,Nénupiot,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+271,Lombre,Nénuphar,souvent,2,,oui,minecraft:lily_pad
+271,Lombre,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+271,Lombre,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+272,Ludicolo,Nénuphar,souvent,3,,oui,minecraft:lily_pad
+272,Ludicolo,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+272,Ludicolo,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+273,Grainipiot,Pousse de chêne noir,souvent,1,,oui,minecraft:dark_oak_sapling
+273,Grainipiot,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+274,Pifeuil,Pousse de chêne noir,souvent,2,,oui,minecraft:dark_oak_sapling
+274,Pifeuil,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+275,Tengalice,Pousse de chêne noir,souvent,3,,oui,minecraft:dark_oak_sapling
+275,Tengalice,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+276,Nirondelle,Plume,souvent,1,,oui,minecraft:feather
+276,Nirondelle,Poulet cru,souvent,1,,oui,minecraft:chicken
+276,Nirondelle,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+277,Hélédelle,Plume,souvent,2,,oui,minecraft:feather
+277,Hélédelle,Poulet cru,souvent,1,,oui,minecraft:chicken
+277,Hélédelle,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+277,Hélédelle,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+278,Goélise,Plume,souvent,1,,oui,minecraft:feather
+278,Goélise,Poulet cru,souvent,1,,oui,minecraft:chicken
+278,Goélise,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+279,Bekipan,Plume,souvent,2,,oui,minecraft:feather
+279,Bekipan,Poulet cru,souvent,1,,oui,minecraft:chicken
+279,Bekipan,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+280,Tarsal,Perle de l’Ender,souvent,1,,oui,minecraft:ender_pearl
+280,Tarsal,Pierre Aube,parfois,1,,oui,cobblemon:dawn_stone
+280,Tarsal,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+280,Tarsal,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+281,Kirlia,Perle de l’Ender,souvent,2,,oui,minecraft:ender_pearl
+281,Kirlia,Pierre Aube,parfois,1,,oui,cobblemon:dawn_stone
+281,Kirlia,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+281,Kirlia,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+282,Gardevoir,Perle de l’Ender,souvent,3,,oui,minecraft:ender_pearl
+282,Gardevoir,Pierre Aube,parfois,1,,oui,cobblemon:dawn_stone
+282,Gardevoir,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+282,Gardevoir,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+283,Arakdo,Fiole de miel,souvent,1,,oui,minecraft:honey_bottle
+283,Arakdo,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+284,Maskadra,Poudre Argentée,parfois,1,,oui,cobblemon:silver_powder
+284,Maskadra,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+285,Balignon,Champignon brun,souvent,1,,oui,minecraft:brown_mushroom
+285,Balignon,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+286,Chapignon,Champignon brun,souvent,2,,oui,minecraft:brown_mushroom
+286,Chapignon,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+287,Parecool,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+288,Vigoroth,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+289,Monaflèmit,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+290,Ningale,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+291,Ninjask,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+292,Munja,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+293,Chuchmur,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+293,Chuchmur,Spray Gorge,parfois,1,,oui,cobblemon:throat_spray
+294,Ramboum,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+294,Ramboum,Spray Gorge,parfois,1,,oui,cobblemon:throat_spray
+295,Brouhabam,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+295,Brouhabam,Spray Gorge,parfois,1,,oui,cobblemon:throat_spray
+296,Makuhita,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+296,Makuhita,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+296,Makuhita,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+297,Hariyama,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+297,Hariyama,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+297,Hariyama,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+298,Azurill,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+299,Tarinor,Silex,souvent,1,,oui,minecraft:flint
+299,Tarinor,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+299,Tarinor,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+299,Tarinor,Aimant,parfois,1,,oui,cobblemon:magnet
+300,Skitty,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+300,Skitty,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+301,Delcatty,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+301,Delcatty,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+302,Ténéfix,Éclat d’améthyste,souvent,2,,oui,minecraft:amethyst_shard
+302,Ténéfix,Diamant,parfois,1,,oui,minecraft:diamond
+302,Ténéfix,Émeraude,parfois,1,,oui,minecraft:emerald
+302,Ténéfix,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+302,Ténéfix,Loupe,parfois,1,,oui,cobblemon:wide_lens
+303,Mysdibule,Balle Fer,parfois,1,,oui,cobblemon:iron_ball
+303,Mysdibule,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+303,Mysdibule,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+304,Galekid,Fer brut,souvent,1,,oui,minecraft:raw_iron
+304,Galekid,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+304,Galekid,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+305,Galegon,Fer brut,souvent,2,,oui,minecraft:raw_iron
+305,Galegon,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+305,Galegon,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+306,Galeking,Fer brut,souvent,3,,oui,minecraft:raw_iron
+306,Galeking,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+306,Galeking,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+307,Méditikka,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+307,Méditikka,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+307,Méditikka,Lunettes Sages,parfois,1,,oui,cobblemon:wise_glasses
+308,Charmina,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+308,Charmina,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+308,Charmina,Lunettes Sages,parfois,1,,oui,cobblemon:wise_glasses
+309,Dynavolt,Os,souvent,1,,oui,minecraft:bone
+309,Dynavolt,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+309,Dynavolt,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+310,Élecsprint,Os,souvent,2,,oui,minecraft:bone
+310,Élecsprint,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+310,Élecsprint,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+311,Posipi,Pile,parfois,1,,oui,cobblemon:cell_battery
+311,Posipi,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+311,Posipi,Aimant,parfois,1,,oui,cobblemon:magnet
+312,Négapi,Pile,parfois,1,,oui,cobblemon:cell_battery
+312,Négapi,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+312,Négapi,Aimant,parfois,1,,oui,cobblemon:magnet
+313,Muciole,Poudre Claire,parfois,1,,oui,cobblemon:bright_powder
+313,Muciole,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+314,Lumivole,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+314,Lumivole,Poudre Claire,parfois,1,,oui,cobblemon:bright_powder
+315,Rosélia,Rosier,souvent,1,,oui,minecraft:rose_bush
+315,Rosélia,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+315,Rosélia,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+315,Rosélia,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+318,Carvanha,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+318,Carvanha,Dent Océan,parfois,1,,oui,cobblemon:deep_sea_tooth
+319,Sharpedo,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+319,Sharpedo,Dent Océan,parfois,1,,oui,cobblemon:deep_sea_tooth
+320,Wailmer,Bloc d’os,souvent,1,,oui,minecraft:bone_block
+320,Wailmer,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+321,Wailord,Bloc d’os,souvent,2,,oui,minecraft:bone_block
+321,Wailord,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+322,Chamallot,Crème de magma,parfois,1,,oui,minecraft:magma_cream
+322,Chamallot,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+323,Camérupt,Crème de magma,parfois,1,,oui,minecraft:magma_cream
+323,Camérupt,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+324,Chartor,Charbon,souvent,2,,oui,minecraft:coal
+324,Chartor,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+324,Chartor,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+324,Chartor,Boule Fumée,parfois,1,,oui,cobblemon:smoke_ball
+325,Spoink,Perle de l’Ender,souvent,1,,oui,minecraft:ender_pearl
+325,Spoink,Côtelette de porc crue,souvent,2,,oui,minecraft:porkchop
+325,Spoink,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+326,Groret,Perle de l’Ender,souvent,2,,oui,minecraft:ender_pearl
+326,Groret,Côtelette de porc crue,souvent,3,,oui,minecraft:porkchop
+326,Groret,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+327,Spinda,Bambou,souvent,2,,oui,minecraft:bamboo
+327,Spinda,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+328,Kraknoix,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+328,Kraknoix,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+329,Vibraninf,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+329,Vibraninf,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+330,Libégon,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+330,Libégon,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+331,Cacnea,Cactus,souvent,1,,oui,minecraft:cactus
+331,Cacnea,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+331,Cacnea,Piquants,parfois,1,,oui,cobblemon:sticky_barb
+331,Cacnea,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+332,Cacturne,Cactus,souvent,2,,oui,minecraft:cactus
+332,Cacturne,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+332,Cacturne,Piquants,parfois,1,,oui,cobblemon:sticky_barb
+332,Cacturne,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+333,Tylton,Poulet cru,souvent,1,,oui,minecraft:chicken
+333,Tylton,Laine blanche,souvent,1,,oui,minecraft:white_wool
+333,Tylton,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+334,Altaria,Poulet cru,souvent,1,,oui,minecraft:chicken
+334,Altaria,Laine blanche,souvent,2,,oui,minecraft:white_wool
+334,Altaria,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+335,Mangriff,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+335,Mangriff,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+335,Mangriff,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+336,Séviper,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+336,Séviper,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+336,Séviper,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+336,Séviper,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+337,Séléroc,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+337,Séléroc,Pierre Lune,parfois,1,,oui,cobblemon:moon_stone
+338,Solaroc,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+338,Solaroc,Pierre Soleil,parfois,1,,oui,cobblemon:sun_stone
+339,Barloche,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+339,Barloche,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+340,Barbicha,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+340,Barbicha,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+343,Balbuto,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+343,Balbuto,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+343,Balbuto,Lumargile,parfois,1,,oui,cobblemon:light_clay
+344,Kaorine,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+344,Kaorine,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+344,Kaorine,Lumargile,parfois,1,,oui,cobblemon:light_clay
+345,Lilia,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+346,Vacilys,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+347,Anorith,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+348,Armaldo,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+349,Barpau,Saumon cru,souvent,1,,oui,minecraft:salmon
+349,Barpau,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+349,Barpau,Bel’écaille,parfois,1,,oui,cobblemon:prism_scale
+350,Milobellus,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+350,Milobellus,Bel’écaille,parfois,1,,oui,cobblemon:prism_scale
+352,Kecleon,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+353,Polichombr,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+353,Polichombr,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+354,Branette,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+354,Branette,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+355,Skelénox,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+355,Skelénox,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+355,Skelénox,Tissu Fauche,parfois,1,,oui,cobblemon:reaper_cloth
+356,Téraclope,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+356,Téraclope,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+356,Téraclope,Tissu Fauche,parfois,1,,oui,cobblemon:reaper_cloth
+357,Tropius,Baie Nanab,souvent,2,,oui,cobblemon:nanab_berry
+358,Éoko,Rune Purifiante,parfois,1,,oui,cobblemon:cleanse_tag
+358,Éoko,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+358,Éoko,Grelot Zen,parfois,1,,oui,cobblemon:soothe_bell
+359,Absol,Orbe Vie,parfois,1,,oui,cobblemon:life_orb
+359,Absol,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+359,Absol,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+360,Okéoké,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+361,Stalgamin,Boule de neige,souvent,1,,oui,minecraft:snowball
+361,Stalgamin,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+361,Stalgamin,Pierre Aube,parfois,1,,oui,cobblemon:dawn_stone
+361,Stalgamin,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+362,Oniglali,Boule de neige,souvent,2,,oui,minecraft:snowball
+362,Oniglali,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+362,Oniglali,Pierre Aube,parfois,1,,oui,cobblemon:dawn_stone
+362,Oniglali,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+363,Obalie,Morue crue,souvent,1,,oui,minecraft:cod
+363,Obalie,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+364,Phogleur,Morue crue,souvent,2,,oui,minecraft:cod
+364,Phogleur,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+365,Kaimorse,Morue crue,souvent,3,,oui,minecraft:cod
+365,Kaimorse,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+366,Coquiperl,Grelot Coque,parfois,1,,oui,cobblemon:shell_bell
+367,Serpang,Dent Océan,parfois,1,,oui,cobblemon:deep_sea_tooth
+368,Rosabyss,Écaille Océan,parfois,1,,oui,cobblemon:deep_sea_scale
+369,Relicanth,Écaille Océan,parfois,1,,oui,cobblemon:deep_sea_scale
+369,Relicanth,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+370,Lovdisc,Écaille Océan,parfois,1,,oui,cobblemon:deep_sea_scale
+371,Draby,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+371,Draby,Écaille Draco,parfois,1,,oui,cobblemon:dragon_scale
+371,Draby,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+372,Drackhaus,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+372,Drackhaus,Écaille Draco,parfois,1,,oui,cobblemon:dragon_scale
+372,Drackhaus,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+373,Drattak,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+373,Drattak,Écaille Draco,parfois,1,,oui,cobblemon:dragon_scale
+373,Drattak,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+374,Terhal,Perle de l’Ender,souvent,1,,oui,minecraft:ender_pearl
+374,Terhal,Peau Métal,parfois,1,,oui,cobblemon:metal_coat
+375,Métang,Perle de l’Ender,souvent,2,,oui,minecraft:ender_pearl
+375,Métang,Peau Métal,parfois,1,,oui,cobblemon:metal_coat
+376,Métalosse,Perle de l’Ender,souvent,3,,oui,minecraft:ender_pearl
+376,Métalosse,Peau Métal,parfois,1,,oui,cobblemon:metal_coat
+377,Regirock,Pierre Dure,souvent,1,,non,cobblemon:hard_stone
+378,Regice,Glace Éternelle,souvent,1,,non,cobblemon:never_melt_ice
+379,Registeel,Peau Métal,souvent,1,,non,cobblemon:metal_coat
+380,Latias,Plume,souvent,4,,non,minecraft:feather
+381,Latios,Plume,souvent,4,,non,minecraft:feather
+384,Rayquaza,Souffle de dragon,souvent,5,,non,minecraft:dragon_breath
+387,Tortipouss,Pousse de chêne,souvent,1,,oui,minecraft:oak_sapling
+387,Tortipouss,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+388,Boskara,Baies sucrées,souvent,4,,oui,minecraft:sweet_berries
+388,Boskara,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+389,Torterra,Pomme,souvent,3,,oui,minecraft:apple
+389,Torterra,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+390,Ouisticram,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+391,Chimpenfeu,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+392,Simiabraz,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+393,Tiplouf,Plume,souvent,1,,oui,minecraft:feather
+393,Tiplouf,Poulet cru,souvent,1,,oui,minecraft:chicken
+393,Tiplouf,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+394,Prinplouf,Plume,souvent,2,,oui,minecraft:feather
+394,Prinplouf,Poulet cru,souvent,1,,oui,minecraft:chicken
+394,Prinplouf,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+395,Pingoléon,Plume,souvent,3,,oui,minecraft:feather
+395,Pingoléon,Poulet cru,souvent,1,,oui,minecraft:chicken
+395,Pingoléon,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+396,Étourmi,Plume,souvent,1,,oui,minecraft:feather
+396,Étourmi,Poulet cru,souvent,1,,oui,minecraft:chicken
+396,Étourmi,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+397,Étourvol,Plume,souvent,2,,oui,minecraft:feather
+397,Étourvol,Poulet cru,souvent,1,,oui,minecraft:chicken
+397,Étourvol,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+397,Étourvol,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+398,Étouraptor,Plume,souvent,3,,oui,minecraft:feather
+398,Étouraptor,Poulet cru,souvent,1,,oui,minecraft:chicken
+398,Étouraptor,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+398,Étouraptor,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+399,Keunotor,Bâton,souvent,1,,oui,minecraft:stick
+399,Keunotor,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+400,Castorno,Bâton,souvent,2,,oui,minecraft:stick
+400,Castorno,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+401,Crikzik,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+401,Crikzik,Métronome,parfois,1,,oui,cobblemon:metronome
+402,Mélokrik,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+402,Mélokrik,Métronome,parfois,1,,oui,cobblemon:metronome
+403,Lixy,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+403,Lixy,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+404,Luxio,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+404,Luxio,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+405,Luxray,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+405,Luxray,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+406,Rozbouton,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+406,Rozbouton,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+406,Rozbouton,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+407,Roserade,Rosier,souvent,2,,oui,minecraft:rose_bush
+407,Roserade,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+407,Roserade,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+407,Roserade,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+408,Kranidos,Os,souvent,1,,oui,minecraft:bone
+409,Charkos,Os,souvent,2,,oui,minecraft:bone
+410,Dinoclier,Os,souvent,1,,oui,minecraft:bone
+411,Bastiodon,Os,souvent,2,,oui,minecraft:bone
+412,Cheniti,Ficelle,souvent,1,,oui,minecraft:string
+412,Cheniti,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+413,Cheniselle,Ficelle,souvent,2,,oui,minecraft:string
+413,Cheniselle,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+413,Cheniselle (Cape Sable),Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+413,Cheniselle (Cape Déchet),Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+414,Papilord,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+414,Papilord,Poudre Argentée,parfois,1,,oui,cobblemon:silver_powder
+415,Apitrini,Fiole de miel,souvent,1,,oui,minecraft:honey_bottle
+415,Apitrini,Rayon de miel,souvent,1,,oui,minecraft:honeycomb
+415,Apitrini,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+415,Apitrini,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+416,Apireine,Fiole de miel,souvent,3,,oui,minecraft:honey_bottle
+416,Apireine,Rayon de miel,souvent,3,,oui,minecraft:honeycomb
+416,Apireine,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+416,Apireine,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+417,Pachirisu,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+418,Mustébouée,Saumon cru,souvent,1,,oui,minecraft:salmon
+418,Mustébouée,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+419,Mustéflott,Saumon cru,souvent,2,,oui,minecraft:salmon
+419,Mustéflott,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+420,Ceribou,Baies sucrées,souvent,3,,oui,minecraft:sweet_berries
+420,Ceribou,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+420,Ceribou,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+421,Ceriflor,Baies sucrées,souvent,4,,oui,minecraft:sweet_berries
+421,Ceriflor,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+421,Ceriflor,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+422,Sancoki,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+422,Sancoki,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+423,Tritosor,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+423,Tritosor,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+424,Capidextre,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+425,Baudrive,Ballon,parfois,1,,oui,cobblemon:air_balloon
+425,Baudrive,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+425,Baudrive,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+426,Grodrive,Ballon,parfois,1,,oui,cobblemon:air_balloon
+426,Grodrive,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+426,Grodrive,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+427,Laporeille,Peau de lapin,souvent,1,,oui,minecraft:rabbit_hide
+427,Laporeille,Lapin cru,souvent,1,,oui,minecraft:rabbit
+427,Laporeille,Carotte,parfois,1,,oui,minecraft:carrot
+427,Laporeille,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+427,Laporeille,Patte de lapin,parfois,1,,oui,minecraft:rabbit_foot
+428,Lockpin,Peau de lapin,souvent,2,,oui,minecraft:rabbit_hide
+428,Lockpin,Lapin cru,souvent,1,,oui,minecraft:rabbit
+428,Lockpin,Carotte,parfois,1,,oui,minecraft:carrot
+428,Lockpin,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+428,Lockpin,Patte de lapin,parfois,1,,oui,minecraft:rabbit_foot
+429,Magirêve,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+429,Magirêve,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+429,Magirêve,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+430,Corboss,Plume,souvent,3,,oui,minecraft:feather
+430,Corboss,Poulet cru,souvent,1,,oui,minecraft:chicken
+430,Corboss,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+431,Chaglam,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+432,Chaffreux,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+433,Korillon,Rune Purifiante,parfois,1,,oui,cobblemon:cleanse_tag
+433,Korillon,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+433,Korillon,Grelot Zen,parfois,1,,oui,cobblemon:soothe_bell
+434,Moufouette,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+435,Moufflair,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+436,Archéomire,Fer brut,souvent,1,,oui,minecraft:raw_iron
+436,Archéomire,Lumargile,parfois,1,,oui,cobblemon:light_clay
+436,Archéomire,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+436,Archéomire,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+437,Archéodong,Fer brut,souvent,2,,oui,minecraft:raw_iron
+437,Archéodong,Lumargile,parfois,1,,oui,cobblemon:light_clay
+437,Archéodong,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+437,Archéodong,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+438,Manzaï,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+438,Manzaï,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+439,Mime Jr.,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+439,Mime Jr.,Lumargile,parfois,1,,oui,cobblemon:light_clay
+440,Ptiravi,Pierre Ovale,parfois,1,,oui,cobblemon:oval_stone
+441,Pijako,Plume,souvent,2,,oui,minecraft:feather
+441,Pijako,Poulet cru,souvent,1,,oui,minecraft:chicken
+441,Pijako,Métronome,parfois,1,,oui,cobblemon:metronome
+441,Pijako,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+442,Spiritomb,Boule Fumée,parfois,1,,oui,cobblemon:smoke_ball
+442,Spiritomb,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+443,Griknot,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+443,Griknot,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+444,Carmache,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+444,Carmache,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+445,Carchacrok,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+445,Carchacrok,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+446,Goinfrex,Pomme,souvent,3,,oui,minecraft:apple
+446,Goinfrex,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+446,Goinfrex,Restes,parfois,1,,oui,cobblemon:leftovers
+447,Riolu,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+447,Riolu,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+448,Lucario,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+448,Lucario,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+449,Hippopotas,Sable,souvent,1,,oui,minecraft:sand
+449,Hippopotas,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+449,Hippopotas,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+450,Hippodocus,Sable,souvent,2,,oui,minecraft:sand
+450,Hippodocus,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+450,Hippodocus,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+451,Rapion,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+451,Rapion,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+452,Drascore,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+452,Drascore,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+453,Cradopaud,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+453,Cradopaud,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+454,Coatox,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+454,Coatox,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+455,Vortente,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+455,Vortente,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+455,Vortente,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+456,Écayon,Morue crue,souvent,1,,oui,minecraft:cod
+456,Écayon,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+456,Écayon,Bel’écaille,parfois,1,,oui,cobblemon:prism_scale
+456,Écayon,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+457,Luminéon,Morue crue,souvent,1,,oui,minecraft:cod
+457,Luminéon,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+457,Luminéon,Bel’écaille,parfois,1,,oui,cobblemon:prism_scale
+457,Luminéon,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+458,Babimanta,Morue crue,souvent,1,,oui,minecraft:cod
+458,Babimanta,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+459,Blizzi,Boule de neige,souvent,1,,oui,minecraft:snowball
+459,Blizzi,Baies sucrées,souvent,3,,oui,minecraft:sweet_berries
+459,Blizzi,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+459,Blizzi,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+460,Blizzaroi,Boule de neige,souvent,2,,oui,minecraft:snowball
+460,Blizzaroi,Baies sucrées,souvent,4,,oui,minecraft:sweet_berries
+460,Blizzaroi,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+460,Blizzaroi,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+461,Dimoret,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+461,Dimoret,Accro Griffe,parfois,1,,oui,cobblemon:grip_claw
+461,Dimoret,Vive Griffe,parfois,1,,oui,cobblemon:quick_claw
+461,Dimoret,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+462,Magnézone,Fer brut,souvent,3,,oui,minecraft:raw_iron
+462,Magnézone,Aimant,parfois,1,,oui,cobblemon:magnet
+462,Magnézone,Peau Métal,parfois,1,,oui,cobblemon:metal_coat
+462,Magnézone,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+463,Coudlangue,Boule de slime,souvent,2,,oui,minecraft:slime_ball
+463,Coudlangue,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+463,Coudlangue,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+464,Rhinastoc,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+464,Rhinastoc,Protecteur,parfois,1,,oui,cobblemon:protector
+465,Bouldeneu,Lianes,souvent,2,,oui,minecraft:vine
+465,Bouldeneu,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+466,Élekable,Poudre de redstone,souvent,3,,oui,minecraft:redstone
+466,Élekable,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+466,Élekable,Électriseur,parfois,1,,oui,cobblemon:electirizer
+467,Maganon,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+467,Maganon,Magmariseur,parfois,1,,oui,cobblemon:magmarizer
+467,Maganon,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+468,Togekiss,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+468,Togekiss,Œuf Chance,parfois,1,,oui,cobblemon:lucky_egg
+468,Togekiss,Pierre Éclat,parfois,1,,oui,cobblemon:shiny_stone
+469,Yanmega,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+469,Yanmega,Loupe,parfois,1,,oui,cobblemon:wide_lens
+470,Phyllali,Pierre Plante,parfois,1,,oui,cobblemon:leaf_stone
+470,Phyllali,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+471,Givrali,Pierre Glace,parfois,1,,oui,cobblemon:ice_stone
+471,Givrali,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+472,Scorvol,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+472,Scorvol,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+472,Scorvol,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+472,Scorvol,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+473,Mammochon,Laine marron,souvent,3,,oui,minecraft:brown_wool
+473,Mammochon,Côtelette de porc crue,souvent,3,,oui,minecraft:porkchop
+473,Mammochon,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+473,Mammochon,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+474,Porygon-Z,CD Douteux,parfois,1,,oui,cobblemon:dubious_disc
+475,Gallame,Perle de l’Ender,souvent,3,,oui,minecraft:ender_pearl
+475,Gallame,Pierre Aube,parfois,1,,oui,cobblemon:dawn_stone
+475,Gallame,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+475,Gallame,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+476,Tarinorme,Silex,souvent,3,,oui,minecraft:flint
+476,Tarinorme,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+476,Tarinorme,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+476,Tarinorme,Aimant,parfois,1,,oui,cobblemon:magnet
+477,Noctunoir,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+477,Noctunoir,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+477,Noctunoir,Tissu Fauche,parfois,1,,oui,cobblemon:reaper_cloth
+478,Momartik,Boule de neige,souvent,2,,oui,minecraft:snowball
+478,Momartik,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+478,Momartik,Pierre Aube,parfois,1,,oui,cobblemon:dawn_stone
+478,Momartik,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+479,Motisma Hélice,Charge de vent,souvent,1,,non,minecraft:wind_charge
+479,Motisma Hélice,Pile,parfois,1,,non,cobblemon:cell_battery
+479,Motisma Froid,Glace,souvent,3,,non,minecraft:ice
+479,Motisma Froid,Pile,parfois,1,,non,cobblemon:cell_battery
+479,Motisma Chaleur,Charbon de bois,souvent,3,,non,minecraft:charcoal
+479,Motisma Chaleur,Pile,parfois,1,,non,cobblemon:cell_battery
+479,Motisma Tonte,Herbes courtes,souvent,3,,non,minecraft:short_grass
+479,Motisma Tonte,Pile,parfois,1,,non,cobblemon:cell_battery
+479,Motisma Lavage,Seau d’eau,souvent,1,,non,minecraft:water_bucket
+479,Motisma Lavage,Pile,parfois,1,,non,cobblemon:cell_battery
+495,Vipélierre,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+496,Lianaja,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+497,Majaspic,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+498,Gruikui,Côtelette de porc crue,souvent,2,,oui,minecraft:porkchop
+498,Gruikui,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+499,Grotichon,Côtelette de porc crue,souvent,3,,oui,minecraft:porkchop
+499,Grotichon,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+500,Roitiflam,Côtelette de porc crue,souvent,4,,oui,minecraft:porkchop
+500,Roitiflam,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+501,Moustillon,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+501,Moustillon,Grelot Coque,parfois,1,,oui,cobblemon:shell_bell
+502,Mateloutre,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+502,Mateloutre,Grelot Coque,parfois,1,,oui,cobblemon:shell_bell
+503,Clamiral,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+503,Clamiral,Grelot Coque,parfois,1,,oui,cobblemon:shell_bell
+504,Ratentif,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+505,Miradar,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+506,Ponchiot,Laine bleue,souvent,1,,oui,minecraft:blue_wool
+506,Ponchiot,Os,souvent,1,,oui,minecraft:bone
+506,Ponchiot,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+507,Ponchien,Laine bleue,souvent,2,,oui,minecraft:blue_wool
+507,Ponchien,Os,souvent,2,,oui,minecraft:bone
+507,Ponchien,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+508,Mastouffe,Laine bleue,souvent,3,,oui,minecraft:blue_wool
+508,Mastouffe,Os,souvent,3,,oui,minecraft:bone
+508,Mastouffe,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+509,Chacripan,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+509,Chacripan,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+510,Léopardus,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+510,Léopardus,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+511,Feuillajou,Pierre Plante,parfois,1,,oui,cobblemon:leaf_stone
+511,Feuillajou,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+511,Feuillajou,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+512,Feuiloutan,Pierre Plante,parfois,1,,oui,cobblemon:leaf_stone
+512,Feuiloutan,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+512,Feuiloutan,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+513,Flamajou,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+513,Flamajou,Pierre Feu,parfois,1,,oui,cobblemon:fire_stone
+513,Flamajou,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+514,Flamoutan,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+514,Flamoutan,Pierre Feu,parfois,1,,oui,cobblemon:fire_stone
+514,Flamoutan,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+515,Flotajou,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+515,Flotajou,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+515,Flotajou,Pierre Eau,parfois,1,,oui,cobblemon:water_stone
+516,Flotoutan,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+516,Flotoutan,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+516,Flotoutan,Pierre Eau,parfois,1,,oui,cobblemon:water_stone
+517,Munna,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+518,Mushana,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+519,Poichigeon,Plume,souvent,1,,oui,minecraft:feather
+519,Poichigeon,Poulet cru,souvent,1,,oui,minecraft:chicken
+519,Poichigeon,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+520,Colombeau,Plume,souvent,2,,oui,minecraft:feather
+520,Colombeau,Poulet cru,souvent,1,,oui,minecraft:chicken
+520,Colombeau,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+520,Colombeau,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+521,Déflaisan,Plume,souvent,3,,oui,minecraft:feather
+521,Déflaisan,Poulet cru,souvent,1,,oui,minecraft:chicken
+521,Déflaisan,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+521,Déflaisan,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+522,Zébibron,Cuir,souvent,1,,oui,minecraft:leather
+522,Zébibron,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+523,Zéblitz,Cuir,souvent,2,,oui,minecraft:leather
+523,Zéblitz,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+524,Nodulithe,Cuivre brut,souvent,1,,oui,minecraft:raw_copper
+524,Nodulithe,Obsidienne,parfois,1,,oui,cobblemon:black_augurite
+524,Nodulithe,Pierre Stase,parfois,1,,oui,cobblemon:everstone
+524,Nodulithe,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+525,Géolithe,Cuivre brut,souvent,2,,oui,minecraft:raw_copper
+525,Géolithe,Obsidienne,parfois,1,,oui,cobblemon:black_augurite
+525,Géolithe,Pierre Stase,parfois,1,,oui,cobblemon:everstone
+525,Géolithe,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+526,Gigalithe,Cuivre brut,souvent,3,,oui,minecraft:raw_copper
+526,Gigalithe,Obsidienne,parfois,1,,oui,cobblemon:black_augurite
+526,Gigalithe,Pierre Stase,parfois,1,,oui,cobblemon:everstone
+526,Gigalithe,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+527,Chovsourir,Laine bleu clair,souvent,1,,oui,minecraft:light_blue_wool
+527,Chovsourir,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+528,Rhinolove,Laine bleu clair,souvent,2,,oui,minecraft:light_blue_wool
+528,Rhinolove,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+529,Rototaupe,Terre,souvent,1,,oui,minecraft:dirt
+529,Rototaupe,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+529,Rototaupe,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+530,Minotaupe,Terre,souvent,2,,oui,minecraft:dirt
+530,Minotaupe,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+530,Minotaupe,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+531,Nanméouïe,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+531,Nanméouïe,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+532,Charpenti,Bandeau Muscle,parfois,1,,oui,cobblemon:muscle_band
+532,Charpenti,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+533,Ouvrifier,Bandeau Muscle,parfois,1,,oui,cobblemon:muscle_band
+533,Ouvrifier,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+534,Bétochef,Bandeau Muscle,parfois,1,,oui,cobblemon:muscle_band
+534,Bétochef,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+535,Tritonde,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+535,Tritonde,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+536,Batracné,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+536,Batracné,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+537,Crapustule,Motte d’argile,souvent,3,,oui,minecraft:clay_ball
+537,Crapustule,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+538,Judokrak,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+538,Judokrak,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+538,Judokrak,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+539,Karaclée,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+539,Karaclée,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+539,Karaclée,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+540,Larveyette,Ficelle,souvent,1,,oui,minecraft:string
+540,Larveyette,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+540,Larveyette,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+540,Larveyette,Herbe Rappel,parfois,1,,oui,cobblemon:revival_herb
+541,Couverdure,Ficelle,souvent,2,,oui,minecraft:string
+541,Couverdure,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+541,Couverdure,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+541,Couverdure,Herbe Rappel,parfois,1,,oui,cobblemon:revival_herb
+542,Manternel,Ficelle,souvent,3,,oui,minecraft:string
+542,Manternel,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+542,Manternel,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+542,Manternel,Herbe Rappel,parfois,1,,oui,cobblemon:revival_herb
+543,Venipatte,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+543,Venipatte,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+544,Scobolide,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+544,Scobolide,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+545,Brutapode,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+545,Brutapode,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+546,Doudouvet,Laine blanche,souvent,1,,oui,minecraft:white_wool
+546,Doudouvet,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+546,Doudouvet,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+547,Farfaduvet,Laine blanche,souvent,2,,oui,minecraft:white_wool
+547,Farfaduvet,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+547,Farfaduvet,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+548,Chlorobule,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+548,Chlorobule,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+548,Chlorobule,Herbe Rappel,parfois,1,,oui,cobblemon:revival_herb
+549,Fragilady,Bulbe,parfois,1,,oui,cobblemon:absorb_bulb
+549,Fragilady,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+549,Fragilady,Herbe Rappel,parfois,1,,oui,cobblemon:revival_herb
+549,Fragilady de Hisui,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+549,Fragilady de Hisui,Herbe Rappel,parfois,1,,oui,cobblemon:revival_herb
+550,Bargantua,Saumon cru,souvent,1,,oui,minecraft:salmon
+550,Bargantua,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+550,Bargantua,Dent Océan,parfois,1,,oui,cobblemon:deep_sea_tooth
+551,Mascaïman,Lunettes Noires,parfois,1,,oui,cobblemon:black_glasses
+551,Mascaïman,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+552,Escroco,Lunettes Noires,parfois,1,,oui,cobblemon:black_glasses
+552,Escroco,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+553,Crocorible,Lunettes Noires,parfois,1,,oui,cobblemon:black_glasses
+553,Crocorible,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+554,Darumarond,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+554,Darumarond de Galar,Pierre Glace,parfois,1,,oui,cobblemon:ice_stone
+554,Darumarond de Galar,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+555,Darumacho,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+555,Darumacho de Galar,Pierre Glace,parfois,1,,oui,cobblemon:ice_stone
+555,Darumacho de Galar,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+556,Maracachi,Cactus,souvent,2,,oui,minecraft:cactus
+556,Maracachi,Graine Herbe,parfois,1,,oui,cobblemon:grassy_seed
+556,Maracachi,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+556,Maracachi,Piquants,parfois,1,,oui,cobblemon:sticky_barb
+557,Crabicoque,Terre cuite,souvent,1,,oui,minecraft:terracotta
+557,Crabicoque,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+558,Crabaraque,Terre cuite,souvent,2,,oui,minecraft:terracotta
+558,Crabaraque,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+559,Baggiguane,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+559,Baggiguane,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+559,Baggiguane,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+560,Baggaïd,Ceinture Noire,parfois,1,,oui,cobblemon:black_belt
+560,Baggaïd,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+560,Baggaïd,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+561,Cryptéro,Perle de l’Ender,souvent,1,,oui,minecraft:ender_pearl
+561,Cryptéro,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+561,Cryptéro,Lumargile,parfois,1,,oui,cobblemon:light_clay
+562,Tutafeh,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+562,Tutafeh de Galar,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+563,Tutankafer,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+564,Carapagos,Écaille de tortue,souvent,2,,oui,minecraft:turtle_scute
+565,Mégapagos,Écaille de tortue,souvent,3,,oui,minecraft:turtle_scute
+566,Arkéapti,Plume,souvent,2,,oui,minecraft:feather
+567,Aéroptéryx,Plume,souvent,3,,oui,minecraft:feather
+568,Miamiasme,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+568,Miamiasme,Restes,parfois,1,,oui,cobblemon:leftovers
+568,Miamiasme,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+568,Miamiasme,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+569,Miasmax,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+569,Miasmax,Restes,parfois,1,,oui,cobblemon:leftovers
+569,Miasmax,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+569,Miasmax,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+570,Zorua,Baies sucrées,souvent,3,,oui,minecraft:sweet_berries
+570,Zorua,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+571,Zoroark,Baies sucrées,souvent,4,,oui,minecraft:sweet_berries
+571,Zoroark,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+571,Zoroark de Hisui,Baies sucrées,souvent,4,,oui,minecraft:sweet_berries
+571,Zoroark de Hisui,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+572,Chinchidou,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+572,Chinchidou,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+573,Pashmilla,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+573,Pashmilla,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+574,Scrutella,Perle de l’Ender,souvent,1,,oui,minecraft:ender_pearl
+574,Scrutella,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+574,Scrutella,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+575,Mesmérella,Perle de l’Ender,souvent,2,,oui,minecraft:ender_pearl
+575,Mesmérella,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+575,Mesmérella,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+576,Sidérella,Perle de l’Ender,souvent,3,,oui,minecraft:ender_pearl
+576,Sidérella,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+576,Sidérella,Cuillère Tordue,parfois,1,,oui,cobblemon:twisted_spoon
+577,Nucléos,Boule de slime,souvent,1,,oui,minecraft:slime_ball
+577,Nucléos,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+578,Méios,Boule de slime,souvent,2,,oui,minecraft:slime_ball
+578,Méios,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+579,Symbios,Boule de slime,souvent,3,,oui,minecraft:slime_ball
+579,Symbios,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+580,Couaneton,Plume,souvent,1,,oui,minecraft:feather
+580,Couaneton,Poulet cru,souvent,1,,oui,minecraft:chicken
+580,Couaneton,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+581,Lakmécygne,Plume,souvent,2,,oui,minecraft:feather
+581,Lakmécygne,Poulet cru,souvent,1,,oui,minecraft:chicken
+581,Lakmécygne,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+581,Lakmécygne,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+582,Sorbébé,Boule de neige,souvent,1,,oui,minecraft:snowball
+582,Sorbébé,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+582,Sorbébé,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+583,Sorboul,Boule de neige,souvent,2,,oui,minecraft:snowball
+583,Sorboul,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+583,Sorboul,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+584,Sorbouboul,Boule de neige,souvent,3,,oui,minecraft:snowball
+584,Sorbouboul,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+584,Sorbouboul,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+585,Vivaldaim,Cuir,souvent,1,,oui,minecraft:leather
+585,Vivaldaim,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+586,Haydaim,Cuir,souvent,2,,oui,minecraft:leather
+586,Haydaim,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+587,Emolga,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+588,Carabing,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+589,Lançargot,Casque en fer,parfois,1,,oui,minecraft:iron_helmet
+589,Lançargot,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+590,Trompignon,Champignon rouge,souvent,1,,oui,minecraft:red_mushroom
+590,Trompignon,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+591,Gaulet,Champignon rouge,souvent,2,,oui,minecraft:red_mushroom
+591,Gaulet,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+592,Viskuse,Poche d’encre luisante,souvent,1,,oui,minecraft:glow_ink_sac
+592,Viskuse,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+593,Moyade,Poche d’encre luisante,souvent,2,,oui,minecraft:glow_ink_sac
+593,Moyade,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+594,Mamanbo,Morue crue,souvent,1,,oui,minecraft:cod
+594,Mamanbo,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+594,Mamanbo,Écaille Océan,parfois,1,,oui,cobblemon:deep_sea_scale
+595,Statitik,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+595,Statitik,Œil d’araignée,souvent,1,,oui,minecraft:spider_eye
+595,Statitik,Ficelle,souvent,1,,oui,minecraft:string
+595,Statitik,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+596,Mygavolt,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+596,Mygavolt,Œil d’araignée,souvent,2,,oui,minecraft:spider_eye
+596,Mygavolt,Ficelle,souvent,2,,oui,minecraft:string
+596,Mygavolt,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+597,Grindur,Fer brut,souvent,1,,oui,minecraft:raw_iron
+597,Grindur,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+597,Grindur,Piquants,parfois,1,,oui,cobblemon:sticky_barb
+598,Noacier,Fer brut,souvent,2,,oui,minecraft:raw_iron
+598,Noacier,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+598,Noacier,Piquants,parfois,1,,oui,cobblemon:sticky_barb
+599,Tic,Fer brut,souvent,1,,oui,minecraft:raw_iron
+600,Clic,Fer brut,souvent,2,,oui,minecraft:raw_iron
+601,Cliticlic,Fer brut,souvent,3,,oui,minecraft:raw_iron
+602,Anchwatt,Boule de slime,souvent,1,,oui,minecraft:slime_ball
+603,Lampéroie,Boule de slime,souvent,2,,oui,minecraft:slime_ball
+604,Ohmassacre,Boule de slime,souvent,3,,oui,minecraft:slime_ball
+605,Lewsor,Chorus,souvent,1,dans l’End,oui,minecraft:chorus_fruit
+605,Lewsor,Perle de l’Ender,souvent,1,,oui,minecraft:ender_pearl
+605,Lewsor,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+605,Lewsor,Lumargile,parfois,1,,oui,cobblemon:light_clay
+606,Neitram,Chorus,souvent,2,dans l’End,oui,minecraft:chorus_fruit
+606,Neitram,Perle de l’Ender,souvent,2,,oui,minecraft:ender_pearl
+606,Neitram,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+606,Neitram,Lumargile,parfois,1,,oui,cobblemon:light_clay
+607,Funécire,Bougie,souvent,1,,oui,minecraft:candle
+607,Funécire,Pierre Nuit,parfois,1,,oui,cobblemon:dusk_stone
+607,Funécire,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+608,Mélancolux,Bougie,souvent,1,,oui,minecraft:candle
+608,Mélancolux,Pierre Nuit,parfois,1,,oui,cobblemon:dusk_stone
+608,Mélancolux,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+609,Lugulabre,Bougie,souvent,3,,oui,minecraft:candle
+609,Lugulabre,Pierre Nuit,parfois,1,,oui,cobblemon:dusk_stone
+609,Lugulabre,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+610,Coupenotte,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+610,Coupenotte,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+611,Incisache,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+611,Incisache,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+612,Tranchodon,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+612,Tranchodon,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+613,Polarhume,Morue crue,souvent,1,,oui,minecraft:cod
+613,Polarhume,Boule de neige,souvent,1,,oui,minecraft:snowball
+613,Polarhume,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+614,Polagriffe,Morue crue,souvent,2,,oui,minecraft:cod
+614,Polagriffe,Boule de neige,souvent,2,,oui,minecraft:snowball
+614,Polagriffe,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+615,Hexagel,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+615,Hexagel,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+616,Escargaume,Casque en fer,parfois,1,,oui,minecraft:iron_helmet
+617,Limaspeed,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+618,Limonde,Boue,souvent,2,,oui,minecraft:mud
+618,Limonde,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+619,Kungfouine,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+619,Kungfouine,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+620,Shaofouine,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+620,Shaofouine,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+621,Drakkarmin,Croc de Dragon,parfois,1,,oui,cobblemon:dragon_fang
+621,Drakkarmin,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+622,Gringolem,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+622,Gringolem,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+622,Gringolem,Lumargile,parfois,1,,oui,cobblemon:light_clay
+623,Golemastoc,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+623,Golemastoc,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+623,Golemastoc,Lumargile,parfois,1,,oui,cobblemon:light_clay
+624,Scalpion,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+624,Scalpion,Casque en fer,parfois,1,,oui,minecraft:iron_helmet
+625,Scalproie,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+625,Scalproie,Casque en fer,parfois,1,,oui,minecraft:iron_helmet
+626,Frison,Laine marron,souvent,2,,oui,minecraft:brown_wool
+626,Frison,Cuir,souvent,2,,oui,minecraft:leather
+626,Frison,Bœuf cru,souvent,3,,oui,minecraft:beef
+626,Frison,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+627,Furaiglon,Plume,souvent,1,,oui,minecraft:feather
+627,Furaiglon,Poulet cru,souvent,1,,oui,minecraft:chicken
+627,Furaiglon,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+628,Gueriaigle,Plume,souvent,2,,oui,minecraft:feather
+628,Gueriaigle,Poulet cru,souvent,1,,oui,minecraft:chicken
+628,Gueriaigle,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+628,Gueriaigle,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+628,Gueriaigle de Hisui,Plume,souvent,2,,oui,minecraft:feather
+628,Gueriaigle de Hisui,Poulet cru,souvent,1,,oui,minecraft:chicken
+628,Gueriaigle de Hisui,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+628,Gueriaigle de Hisui,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+631,Aflamanoir,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+631,Aflamanoir,Orbe Flamme,parfois,1,,oui,cobblemon:flame_orb
+631,Aflamanoir,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+632,Fermite,Fer brut,souvent,1,,oui,minecraft:raw_iron
+632,Fermite,Baie Chocco,parfois,1,,oui,cobblemon:occa_berry
+633,Solochi,Souffle de dragon,souvent,1,,oui,minecraft:dragon_breath
+633,Solochi,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+634,Diamat,Souffle de dragon,souvent,2,,oui,minecraft:dragon_breath
+634,Diamat,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+635,Trioxhydre,Souffle de dragon,souvent,3,,oui,minecraft:dragon_breath
+635,Trioxhydre,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+636,Pyronille,Ficelle,souvent,1,,oui,minecraft:string
+636,Pyronille,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+636,Pyronille,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+636,Pyronille,Poudre Argentée,parfois,1,,oui,cobblemon:silver_powder
+637,Pyrax,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+637,Pyrax,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+637,Pyrax,Poudre Argentée,parfois,1,,oui,cobblemon:silver_powder
+650,Marisson,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+651,Boguérisse,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+652,Blindépique,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+653,Feunnec,Poudre de Blaze,souvent,1,,oui,minecraft:blaze_powder
+653,Feunnec,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+654,Roussil,Poudre de Blaze,souvent,2,,oui,minecraft:blaze_powder
+654,Roussil,Bâton,souvent,1,,oui,minecraft:stick
+654,Roussil,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+655,Goupelin,Poudre de Blaze,souvent,3,,oui,minecraft:blaze_powder
+655,Goupelin,Bâton,souvent,1,,oui,minecraft:stick
+655,Goupelin,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+656,Grenousse,Grelampe nacrée,souvent,1,,oui,minecraft:pearlescent_froglight
+656,Grenousse,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+657,Croâporal,Grelampe nacrée,souvent,2,,oui,minecraft:pearlescent_froglight
+657,Croâporal,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+658,Amphinobi,Grelampe nacrée,souvent,3,,oui,minecraft:pearlescent_froglight
+658,Amphinobi,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+659,Sapereau,Peau de lapin,souvent,1,,oui,minecraft:rabbit_hide
+659,Sapereau,Lapin cru,souvent,1,,oui,minecraft:rabbit
+659,Sapereau,Carotte,parfois,1,,oui,minecraft:carrot
+659,Sapereau,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+659,Sapereau,Patte de lapin,parfois,1,,oui,minecraft:rabbit_foot
+660,Excavarenne,Peau de lapin,souvent,2,,oui,minecraft:rabbit_hide
+660,Excavarenne,Lapin cru,souvent,1,,oui,minecraft:rabbit
+660,Excavarenne,Carotte,parfois,1,,oui,minecraft:carrot
+660,Excavarenne,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+660,Excavarenne,Patte de lapin,parfois,1,,oui,minecraft:rabbit_foot
+661,Passerouge,Plume,souvent,1,,oui,minecraft:feather
+661,Passerouge,Poulet cru,souvent,1,,oui,minecraft:chicken
+661,Passerouge,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+662,Braisillon,Plume,souvent,2,,oui,minecraft:feather
+662,Braisillon,Poulet cru,souvent,1,,oui,minecraft:chicken
+662,Braisillon,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+662,Braisillon,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+663,Flambusard,Plume,souvent,3,,oui,minecraft:feather
+663,Flambusard,Poulet cru,souvent,1,,oui,minecraft:chicken
+663,Flambusard,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+663,Flambusard,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+664,Lépidonille,Ficelle,souvent,1,,oui,minecraft:string
+664,Lépidonille,Poudre Claire,parfois,1,,oui,cobblemon:bright_powder
+664,Lépidonille,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+665,Pérégrain,Ficelle,souvent,2,,oui,minecraft:string
+665,Pérégrain,Poudre Claire,parfois,1,,oui,cobblemon:bright_powder
+665,Pérégrain,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+666,Prismillon,Poudre Claire,parfois,1,,oui,cobblemon:bright_powder
+666,Prismillon,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+666,Prismillon,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+667,Hélionceau,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+667,Hélionceau,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+667,Hélionceau,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+668,Némélios,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+668,Némélios,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+668,Némélios,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+669,Flabébé,Coquelicot,souvent,1,,oui,minecraft:poppy
+669,Flabébé,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+669,Flabébé (Fleur Bleue),Bleuet,souvent,1,,oui,minecraft:cornflower
+669,Flabébé (Fleur Bleue),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+669,Flabébé (Fleur Orange),Tulipe orange,souvent,1,,oui,minecraft:orange_tulip
+669,Flabébé (Fleur Orange),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+669,Flabébé (Fleur Blanche),Marguerite,souvent,1,,oui,minecraft:oxeye_daisy
+669,Flabébé (Fleur Blanche),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+669,Flabébé (Fleur Jaune),Pissenlit,souvent,1,,oui,minecraft:dandelion
+669,Flabébé (Fleur Jaune),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+670,Floette,Coquelicot,souvent,1,,oui,minecraft:poppy
+670,Floette,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+670,Floette (Fleur Bleue),Bleuet,souvent,1,,oui,minecraft:cornflower
+670,Floette (Fleur Bleue),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+670,Floette (Fleur Éternelle),Rose de Wither,souvent,1,,oui,minecraft:wither_rose
+670,Floette (Fleur Éternelle),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+670,Floette (Fleur Orange),Tulipe orange,souvent,1,,oui,minecraft:orange_tulip
+670,Floette (Fleur Orange),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+670,Floette (Fleur Blanche),Marguerite,souvent,1,,oui,minecraft:oxeye_daisy
+670,Floette (Fleur Blanche),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+670,Floette (Fleur Jaune),Pissenlit,souvent,1,,oui,minecraft:dandelion
+670,Floette (Fleur Jaune),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+671,Florges,Coquelicot,souvent,3,,oui,minecraft:poppy
+671,Florges,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+671,Florges (Fleur Bleue),Bleuet,souvent,3,,oui,minecraft:cornflower
+671,Florges (Fleur Bleue),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+671,Florges (Fleur Orange),Tulipe orange,souvent,3,,oui,minecraft:orange_tulip
+671,Florges (Fleur Orange),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+671,Florges (Fleur Blanche),Marguerite,souvent,3,,oui,minecraft:oxeye_daisy
+671,Florges (Fleur Blanche),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+671,Florges (Fleur Jaune),Pissenlit,souvent,3,,oui,minecraft:dandelion
+671,Florges (Fleur Jaune),Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+672,Cabriolaine,Mouton cru,souvent,2,,oui,minecraft:mutton
+672,Cabriolaine,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+673,Chevroum,Mouton cru,souvent,3,,oui,minecraft:mutton
+673,Chevroum,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+674,Pandespiègle,Bambou,souvent,1,,oui,minecraft:bamboo
+674,Pandespiègle,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+674,Pandespiègle,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+675,Pandarbare,Bambou,souvent,2,,oui,minecraft:bamboo
+675,Pandarbare,Herbe Mental,parfois,1,,oui,cobblemon:mental_herb
+675,Pandarbare,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+676,Couafarel,Os,souvent,2,,oui,minecraft:bone
+676,Couafarel,Laine blanche,souvent,2,,oui,minecraft:white_wool
+676,Couafarel,Mouchoir Soie,parfois,1,,oui,cobblemon:silk_scarf
+677,Psystigri,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+678,Mistigrix,Baie Lampou,parfois,1,,oui,cobblemon:colbur_berry
+679,Monorpale,Pépite de fer,souvent,1,,oui,minecraft:iron_nugget
+679,Monorpale,Pierre Nuit,parfois,1,,oui,cobblemon:dusk_stone
+679,Monorpale,Épée en fer,parfois,1,,oui,minecraft:iron_sword
+680,Dimoclès,Pépite de fer,souvent,2,,oui,minecraft:iron_nugget
+680,Dimoclès,Pierre Nuit,parfois,1,,oui,cobblemon:dusk_stone
+680,Dimoclès,Épée en fer,parfois,1,,oui,minecraft:iron_sword
+681,Exagide,Pépite de fer,souvent,3,,oui,minecraft:iron_nugget
+681,Exagide,Garde-Talent,parfois,1,,oui,cobblemon:ability_shield
+681,Exagide,Pierre Nuit,parfois,1,,oui,cobblemon:dusk_stone
+681,Exagide,Épée en fer,parfois,1,,oui,minecraft:iron_sword
+682,Fluvetin,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+682,Fluvetin,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+683,Cocotine,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+683,Cocotine,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+684,Sucroquin,Sucre,souvent,1,,oui,minecraft:sugar
+684,Sucroquin,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+684,Sucroquin,Gâteau,parfois,1,,oui,minecraft:cake
+685,Cupcanaille,Sucre,souvent,2,,oui,minecraft:sugar
+685,Cupcanaille,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+685,Cupcanaille,Gâteau,parfois,1,,oui,minecraft:cake
+686,Sepiatop,Poche d’encre,souvent,1,,oui,minecraft:ink_sac
+686,Sepiatop,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+687,Sepiatroce,Poche d’encre,souvent,2,,oui,minecraft:ink_sac
+687,Sepiatroce,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+688,Opermine,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+689,Golgopathe,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+690,Venalgue,Algue,souvent,1,,oui,minecraft:kelp
+690,Venalgue,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+691,Kravarech,Algue,souvent,2,,oui,minecraft:kelp
+691,Kravarech,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+696,Ptyranidur,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+697,Rexillius,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+698,Amagara,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+699,Dragmara,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+700,Nymphali,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+700,Nymphali,Pierre Éclat,parfois,1,,oui,cobblemon:shiny_stone
+701,Brutalibré,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+701,Brutalibré,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+701,Brutalibré,Roche Royale,parfois,1,,oui,cobblemon:kings_rock
+702,Dedenne,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+703,Strassie,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+703,Strassie,Diamant,parfois,1,,oui,minecraft:diamond
+703,Strassie,Pierrallégée,parfois,1,,oui,cobblemon:float_stone
+704,Mucuscule,Boule de slime,souvent,1,,oui,minecraft:slime_ball
+704,Mucuscule,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+704,Mucuscule,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+705,Colimucus,Boule de slime,souvent,2,,oui,minecraft:slime_ball
+705,Colimucus,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+705,Colimucus,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+705,Colimucus de Hisui,Lingot de fer,souvent,3,,oui,minecraft:iron_ingot
+705,Colimucus de Hisui,Boule de slime,souvent,3,,oui,minecraft:slime_ball
+705,Colimucus de Hisui,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+705,Colimucus de Hisui,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+706,Muplodocus,Boule de slime,souvent,3,,oui,minecraft:slime_ball
+706,Muplodocus,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+706,Muplodocus,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+706,Muplodocus de Hisui,Lingot de fer,souvent,4,,oui,minecraft:iron_ingot
+706,Muplodocus de Hisui,Boule de slime,souvent,4,,oui,minecraft:slime_ball
+706,Muplodocus de Hisui,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+706,Muplodocus de Hisui,Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+707,Trousselin,Étiquette,parfois,1,,oui,minecraft:name_tag
+708,Brocélôme,Citrouille-lanterne,souvent,1,,oui,minecraft:jack_o_lantern
+708,Brocélôme,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+708,Brocélôme,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+709,Desséliande,Citrouille-lanterne,souvent,1,,oui,minecraft:jack_o_lantern
+709,Desséliande,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+709,Desséliande,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+710,Pitrouille,Graines de citrouille,souvent,1,,oui,minecraft:pumpkin_seeds
+710,Pitrouille,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+710,Pitrouille,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+711,Banshitrouye,Graines de citrouille,souvent,2,,oui,minecraft:pumpkin_seeds
+711,Banshitrouye,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+711,Banshitrouye,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+712,Grelaçon,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+712,Grelaçon,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+713,Séracrawl,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+713,Séracrawl,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+713,Séracrawl de Hisui,Glace,souvent,2,,oui,minecraft:ice
+713,Séracrawl de Hisui,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+713,Séracrawl de Hisui,Glace Éternelle,parfois,1,,oui,cobblemon:never_melt_ice
+714,Sonistrelle,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+714,Sonistrelle,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+715,Bruyverne,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+715,Bruyverne,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+722,Brindibou,Plume,souvent,1,,oui,minecraft:feather
+722,Brindibou,Poulet cru,souvent,1,,oui,minecraft:chicken
+722,Brindibou,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+723,Efflèche,Plume,souvent,2,,oui,minecraft:feather
+723,Efflèche,Poulet cru,souvent,1,,oui,minecraft:chicken
+723,Efflèche,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+724,Archéduc,Plume,souvent,3,,oui,minecraft:feather
+724,Archéduc,Poulet cru,souvent,1,,oui,minecraft:chicken
+724,Archéduc,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+724,Archéduc de Hisui,Plume,souvent,4,,oui,minecraft:feather
+724,Archéduc de Hisui,Poulet cru,souvent,1,,oui,minecraft:chicken
+724,Archéduc de Hisui,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+725,Flamiaou,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+725,Flamiaou,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+726,Matoufeu,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+726,Matoufeu,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+727,Félinferno,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+727,Félinferno,Ceinture Pro,parfois,1,,oui,cobblemon:expert_belt
+728,Otaquin,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+728,Otaquin,Spray Gorge,parfois,1,,oui,cobblemon:throat_spray
+729,Otarlette,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+729,Otarlette,Spray Gorge,parfois,1,,oui,cobblemon:throat_spray
+730,Oratoria,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+730,Oratoria,Spray Gorge,parfois,1,,oui,cobblemon:throat_spray
+731,Picassaut,Plume,souvent,1,,oui,minecraft:feather
+731,Picassaut,Poulet cru,souvent,1,,oui,minecraft:chicken
+732,Piclairon,Plume,souvent,2,,oui,minecraft:feather
+732,Piclairon,Poulet cru,souvent,1,,oui,minecraft:chicken
+732,Piclairon,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+733,Bazoucan,Plume,souvent,3,,oui,minecraft:feather
+733,Bazoucan,Poulet cru,souvent,1,,oui,minecraft:chicken
+733,Bazoucan,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+734,Manglouton,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+735,Argouste,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+736,Larvibule,Ficelle,souvent,1,,oui,minecraft:string
+736,Larvibule,Pile,parfois,1,,oui,cobblemon:cell_battery
+736,Larvibule,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+737,Chrysapile,Ficelle,souvent,2,,oui,minecraft:string
+737,Chrysapile,Pile,parfois,1,,oui,cobblemon:cell_battery
+737,Chrysapile,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+738,Lucanon,Pile,parfois,1,,oui,cobblemon:cell_battery
+738,Lucanon,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+739,Crabagarre,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+740,Crabominable,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+742,Bombydou,Fiole de miel,souvent,1,,oui,minecraft:honey_bottle
+742,Bombydou,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+743,Rubombelle,Fiole de miel,souvent,2,,oui,minecraft:honey_bottle
+743,Rubombelle,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+744,Rocabot,Os,souvent,1,,oui,minecraft:bone
+744,Rocabot,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+744,Rocabot,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+744,Rocabot,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+745,Lougaroc,Os,souvent,2,,oui,minecraft:bone
+745,Lougaroc,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+745,Lougaroc,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+745,Lougaroc,Pierre Dure,parfois,1,,oui,cobblemon:hard_stone
+746,Froussardine,Morue crue,souvent,1,,oui,minecraft:cod
+746,Froussardine,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+747,Vorastérie,Boule de slime,souvent,1,,oui,minecraft:slime_ball
+747,Vorastérie,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+747,Vorastérie,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+748,Prédastérie,Boule de slime,souvent,2,,oui,minecraft:slime_ball
+748,Prédastérie,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+748,Prédastérie,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+749,Tiboudet,Motte d’argile,souvent,1,,oui,minecraft:clay_ball
+749,Tiboudet,Cuir,souvent,1,,oui,minecraft:leather
+749,Tiboudet,Lumargile,parfois,1,,oui,cobblemon:light_clay
+749,Tiboudet,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+750,Bourrinos,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+750,Bourrinos,Cuir,souvent,2,,oui,minecraft:leather
+750,Bourrinos,Lumargile,parfois,1,,oui,cobblemon:light_clay
+750,Bourrinos,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+751,Araqua,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+751,Araqua,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+752,Tarenbulle,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+752,Tarenbulle,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+753,Mimantis,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+753,Mimantis,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+754,Floramantis,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+754,Floramantis,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+755,Spododo,Champignon brun,souvent,1,,oui,minecraft:brown_mushroom
+755,Spododo,Poudre Claire,parfois,1,,oui,cobblemon:bright_powder
+755,Spododo,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+755,Spododo,Lichen Lumineux,parfois,1,,oui,cobblemon:luminous_moss
+756,Lampignon,Champignon brun,souvent,2,,oui,minecraft:brown_mushroom
+756,Lampignon,Poudre Claire,parfois,1,,oui,cobblemon:bright_powder
+756,Lampignon,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+756,Lampignon,Lichen Lumineux,parfois,1,,oui,cobblemon:luminous_moss
+757,Tritox,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+757,Tritox,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+757,Tritox,Boule Fumée,parfois,1,,oui,cobblemon:smoke_ball
+758,Malamandre,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+758,Malamandre,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+758,Malamandre,Boule Fumée,parfois,1,,oui,cobblemon:smoke_ball
+759,Nounourson,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+760,Chelours,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+761,Croquine,Graine Herbe,parfois,1,,oui,cobblemon:grassy_seed
+761,Croquine,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+762,Candine,Graine Herbe,parfois,1,,oui,cobblemon:grassy_seed
+762,Candine,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+763,Sucreine,Graine Herbe,parfois,1,,oui,cobblemon:grassy_seed
+763,Sucreine,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+764,Guérilande,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+764,Guérilande,Graine Brume,parfois,1,,oui,cobblemon:misty_seed
+767,Sovkipou,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+768,Sarmuraï,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+769,Bacabouh,Sable,souvent,1,,oui,minecraft:sand
+769,Bacabouh,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+769,Bacabouh,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+770,Trépassable,Sable,souvent,2,,oui,minecraft:sand
+770,Trépassable,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+770,Trépassable,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+771,Concombaffe,Boule de slime,souvent,2,,oui,minecraft:slime_ball
+774,Météno,Pierrallégée,parfois,1,,oui,cobblemon:float_stone
+775,Dodoala,Bûche d’acacia,souvent,1,,oui,minecraft:acacia_log
+775,Dodoala,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+776,Boumata,Écaille de tortue,souvent,2,,oui,minecraft:turtle_scute
+776,Boumata,Charbon de bois,parfois,1,,oui,minecraft:charcoal
+776,Boumata,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+777,Togedemaru,Graine Électrik,parfois,1,,oui,cobblemon:electric_seed
+777,Togedemaru,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+778,Mimiqui,Baie Maron,parfois,1,,oui,cobblemon:chesto_berry
+778,Mimiqui,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+779,Denticrisse,Morue crue,souvent,1,,oui,minecraft:cod
+779,Denticrisse,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+779,Denticrisse,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+780,Draïeul,Souffle de dragon,parfois,1,,oui,minecraft:dragon_breath
+780,Draïeul,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+781,Sinistrail,Algue,souvent,2,,oui,minecraft:kelp
+781,Sinistrail,Fer brut,souvent,2,,oui,minecraft:raw_iron
+782,Bébécaille,Écaille Draco,souvent,1,,oui,cobblemon:dragon_scale
+782,Bébécaille,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+782,Bébécaille,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+783,Écaïd,Écaille Draco,souvent,2,,oui,cobblemon:dragon_scale
+783,Écaïd,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+783,Écaïd,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+784,Ékaïser,Écaille Draco,souvent,3,,oui,cobblemon:dragon_scale
+784,Ékaïser,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+784,Ékaïser,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+803,Vémini,Éclat d’écho,souvent,2,,non,minecraft:echo_shard
+804,Mandrillon,Éclat d’écho,souvent,3,,non,minecraft:echo_shard
+810,Ouistempo,Bâton,souvent,1,,oui,minecraft:stick
+810,Ouistempo,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+811,Badabouin,Bâton,souvent,2,,oui,minecraft:stick
+811,Badabouin,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+812,Gorythmic,Bâton,souvent,2,,oui,minecraft:stick
+812,Gorythmic,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+813,Flambino,Peau de lapin,souvent,1,,oui,minecraft:rabbit_hide
+813,Flambino,Lapin cru,souvent,1,,oui,minecraft:rabbit
+813,Flambino,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+813,Flambino,Patte de lapin,parfois,1,,oui,minecraft:rabbit_foot
+814,Lapyro,Peau de lapin,souvent,2,,oui,minecraft:rabbit_hide
+814,Lapyro,Lapin cru,souvent,1,,oui,minecraft:rabbit
+814,Lapyro,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+814,Lapyro,Patte de lapin,parfois,1,,oui,minecraft:rabbit_foot
+815,Pyrobut,Peau de lapin,souvent,3,,oui,minecraft:rabbit_hide
+815,Pyrobut,Lapin cru,souvent,1,,oui,minecraft:rabbit
+815,Pyrobut,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+815,Pyrobut,Patte de lapin,parfois,1,,oui,minecraft:rabbit_foot
+816,Larméléon,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+817,Arrozard,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+818,Lézargus,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+819,Rongourmand,Baie Oran,souvent,1,,oui,cobblemon:oran_berry
+820,Rongrigou,Baie Oran,souvent,2,,oui,cobblemon:oran_berry
+821,Minisange,Plume,souvent,1,,oui,minecraft:feather
+821,Minisange,Poulet cru,souvent,1,,oui,minecraft:chicken
+821,Minisange,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+822,Bleuseille,Plume,souvent,2,,oui,minecraft:feather
+822,Bleuseille,Poulet cru,souvent,1,,oui,minecraft:chicken
+822,Bleuseille,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+822,Bleuseille,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+823,Corvaillus,Plume,souvent,3,,oui,minecraft:feather
+823,Corvaillus,Poulet cru,souvent,1,,oui,minecraft:chicken
+823,Corvaillus,Peau Métal,parfois,1,,oui,cobblemon:metal_coat
+823,Corvaillus,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+827,Goupilou,Baies sucrées,souvent,3,,oui,minecraft:sweet_berries
+827,Goupilou,Émeraude,parfois,1,,oui,minecraft:emerald
+827,Goupilou,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+828,Roublenard,Baies sucrées,souvent,4,,oui,minecraft:sweet_berries
+828,Roublenard,Émeraude,parfois,1,,oui,minecraft:emerald
+828,Roublenard,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+829,Tournicoton,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+830,Blancoton,Laine blanche,souvent,2,,oui,minecraft:white_wool
+830,Blancoton,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+831,Moumouton,Mouton cru,souvent,2,,oui,minecraft:mutton
+831,Moumouton,Laine blanche,souvent,1,,oui,minecraft:white_wool
+832,Moumouflon,Mouton cru,souvent,3,,oui,minecraft:mutton
+832,Moumouflon,Laine blanche,souvent,2,,oui,minecraft:white_wool
+833,Khélocrok,Écaille de tortue,souvent,1,,oui,minecraft:turtle_scute
+833,Khélocrok,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+834,Torgamord,Écaille de tortue,souvent,2,,oui,minecraft:turtle_scute
+834,Torgamord,Baie Ratam,parfois,1,,oui,cobblemon:rindo_berry
+835,Voltoutou,Os,souvent,1,,oui,minecraft:bone
+835,Voltoutou,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+836,Fulgudog,Os,souvent,2,,oui,minecraft:bone
+836,Fulgudog,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+837,Charbi,Charbon,souvent,1,,oui,minecraft:coal
+837,Charbi,Obsidienne,parfois,1,,oui,cobblemon:black_augurite
+837,Charbi,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+838,Wagomine,Charbon,souvent,2,,oui,minecraft:coal
+838,Wagomine,Obsidienne,parfois,1,,oui,cobblemon:black_augurite
+838,Wagomine,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+839,Monthracite,Charbon,souvent,3,,oui,minecraft:coal
+839,Monthracite,Obsidienne,parfois,1,,oui,cobblemon:black_augurite
+839,Monthracite,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+840,Verpom,Pomme,souvent,1,,oui,minecraft:apple
+840,Verpom,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+841,Pomdrapi,Pomme,souvent,1,,oui,minecraft:apple
+841,Pomdrapi,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+842,Dratatin,Pomme,souvent,1,,oui,minecraft:apple
+842,Dratatin,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+843,Dunaja,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+844,Dunaconda,Sable Doux,parfois,1,,oui,cobblemon:soft_sand
+845,Nigosier,Plume,souvent,2,,oui,minecraft:feather
+845,Nigosier,Poulet cru,souvent,1,,oui,minecraft:chicken
+845,Nigosier,Morue crue,souvent,2,,oui,minecraft:cod
+845,Nigosier,Baie Parma,parfois,1,,oui,cobblemon:wacan_berry
+846,Embrochet,Saumon cru,souvent,1,,oui,minecraft:salmon
+846,Embrochet,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+847,Hastacuda,Saumon cru,souvent,1,,oui,minecraft:salmon
+847,Hastacuda,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+848,Toxizap,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+849,Salarsen,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+849,Salarsen (Forme Grave),Carapace Mue,parfois,1,,oui,cobblemon:shed_shell
+850,Grillepattes,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+850,Grillepattes,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+851,Scolocendre,Poudre de Blaze,parfois,1,,oui,minecraft:blaze_powder
+851,Scolocendre,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+852,Poulpaf,Poche d’encre,souvent,3,,oui,minecraft:ink_sac
+852,Poulpaf,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+853,Krakos,Poche d’encre,souvent,4,,oui,minecraft:ink_sac
+853,Krakos,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+854,Théffroi,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+855,Polthégeist,Rune Sort,parfois,1,,oui,cobblemon:spell_tag
+856,Bibichut,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+857,Chapotus,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+858,Sorcilence,Baie Babiri,parfois,1,,oui,cobblemon:babiri_berry
+859,Grimalin,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+860,Fourbelin,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+861,Angoliath,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+862,Ixon,Baie Pomroz,parfois,1,,oui,cobblemon:chople_berry
+863,Berserkatt,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+863,Berserkatt,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+864,Corayôme,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+865,Palarticho,Plume,souvent,2,,oui,minecraft:feather
+865,Palarticho,Soignon,souvent,1,,oui,cobblemon:medicinal_leek
+865,Palarticho,Poulet cru,souvent,1,,oui,minecraft:chicken
+865,Palarticho,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+866,M. Glaquette,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+867,Tutétékri,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+868,Crèmy,Sucre,souvent,1,,oui,minecraft:sugar
+869,Charmilly,Sucre,souvent,2,,oui,minecraft:sugar
+869,Charmilly,Gâteau,parfois,1,,oui,minecraft:cake
+870,Hexadron,Casque en or,parfois,1,,oui,minecraft:golden_helmet
+870,Hexadron,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+872,Frissonille,Boule de neige,souvent,1,,oui,minecraft:snowball
+872,Frissonille,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+872,Frissonille,Poudre Argentée,parfois,1,,oui,cobblemon:silver_powder
+873,Beldeneige,Boule de neige,souvent,2,,oui,minecraft:snowball
+873,Beldeneige,Baie Charti,parfois,1,,oui,cobblemon:charti_berry
+873,Beldeneige,Poudre Argentée,parfois,1,,oui,cobblemon:silver_powder
+874,Dolman,Roche,souvent,2,,oui,minecraft:stone
+874,Dolman,Lichen Lumineux,parfois,1,,oui,cobblemon:luminous_moss
+875,Bekaglaçon,Glace bleue,souvent,1,,oui,minecraft:blue_ice
+875,Bekaglaçon,Plume,souvent,1,,oui,minecraft:feather
+875,Bekaglaçon,Poulet cru,souvent,1,,oui,minecraft:chicken
+875,Bekaglaçon,Morue crue,souvent,1,,oui,minecraft:cod
+875,Bekaglaçon,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+876,Wimessir,Baie Remu,parfois,1,,oui,cobblemon:bluk_berry
+876,Wimessir,Chariot Distordu,parfois,1,,oui,cobblemon:room_service
+877,Morpeko,Baie Selro,parfois,1,,oui,cobblemon:roseli_berry
+878,Charibari,Cuivre brut,souvent,1,,oui,minecraft:raw_copper
+878,Charibari,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+878,Charibari,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+879,Pachyradjah,Cuivre brut,souvent,2,,oui,minecraft:raw_copper
+879,Pachyradjah,Ralentiqueue,parfois,1,,oui,cobblemon:lagging_tail
+879,Pachyradjah,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+880,Galvagon,Os,souvent,2,,non,minecraft:bone
+880,Galvagon,Plume,souvent,2,,non,minecraft:feather
+881,Galvagla,Os,souvent,2,,non,minecraft:bone
+881,Galvagla,Plume,souvent,2,,non,minecraft:feather
+882,Hydragon,Os,souvent,2,,non,minecraft:bone
+882,Hydragon,Morue crue,souvent,1,,non,minecraft:cod
+883,Hydragla,Os,souvent,2,,non,minecraft:bone
+883,Hydragla,Morue crue,souvent,1,,non,minecraft:cod
+884,Duralugon,Lingot de fer,souvent,1,,oui,minecraft:iron_ingot
+885,Fantyrm,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+885,Fantyrm,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+886,Dispareptil,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+886,Dispareptil,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+887,Lanssorien,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+887,Lanssorien,Membrane de Phantom,parfois,1,,oui,minecraft:phantom_membrane
+899,Cerbyllin,Cuir,souvent,2,,oui,minecraft:leather
+899,Cerbyllin,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+900,Hachécateur,Hache en pierre,souvent,2,,oui,minecraft:stone_axe
+900,Hachécateur,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+901,Ursaking,Baies sucrées,souvent,5,,oui,minecraft:sweet_berries
+901,Ursaking,Fiole de miel,parfois,1,,oui,minecraft:honey_bottle
+901,Ursaking,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+901,Ursaking,Bloc de Tourbe,parfois,1,,oui,cobblemon:peat_block
+902,Paragruel,Saumon cru,souvent,1,,oui,minecraft:salmon
+902,Paragruel,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+903,Farfurex,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+903,Farfurex,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+903,Farfurex,Griffe Rasoir,parfois,1,,oui,cobblemon:razor_claw
+904,Qwilpik,Éclat de prismarine,souvent,2,,oui,minecraft:prismarine_shard
+904,Qwilpik,Poisson-globe,souvent,1,,oui,minecraft:pufferfish
+904,Qwilpik,Pic Venin,parfois,1,,oui,cobblemon:poison_barb
+906,Poussacha,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+907,Matourgeon,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+908,Miascarade,Graine Miracle,parfois,1,,oui,cobblemon:miracle_seed
+909,Chochodile,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+910,Crocogril,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+911,Flâmigator,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+912,Coiffeton,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+913,Canarbello,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+914,Palmaval,Eau Mystique,parfois,1,,oui,cobblemon:mystic_water
+915,Gourmelet,Côtelette de porc crue,souvent,2,,oui,minecraft:porkchop
+915,Gourmelet,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+916,Fragroin,Côtelette de porc crue,souvent,3,,oui,minecraft:porkchop
+916,Fragroin,Baie Oran,parfois,1,,oui,cobblemon:oran_berry
+917,Tissenboule,Œil d’araignée,souvent,1,,oui,minecraft:spider_eye
+917,Tissenboule,Ficelle,souvent,1,,oui,minecraft:string
+918,Filentrappe,Œil d’araignée,souvent,2,,oui,minecraft:spider_eye
+918,Filentrappe,Ficelle,souvent,2,,oui,minecraft:string
+919,Lilliterelle,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+920,Gambex,Baie Cobaba,parfois,1,,oui,cobblemon:coba_berry
+924,Compagnol,Graines de blé,souvent,1,,oui,minecraft:wheat_seeds
+924,Compagnol,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+925,Famignol,Graines de blé,souvent,2,,oui,minecraft:wheat_seeds
+925,Famignol,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+926,Pâtachiot,Pain,souvent,1,,oui,minecraft:bread
+926,Pâtachiot,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+927,Briochien,Pain,souvent,2,,oui,minecraft:bread
+927,Briochien,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+928,Olivini,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+928,Olivini,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+929,Olivado,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+929,Olivado,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+930,Arboliva,Grosse Racine,parfois,1,,oui,cobblemon:big_root
+930,Arboliva,Baie Kébia,parfois,1,,oui,cobblemon:kebia_berry
+931,Tapatoès,Plume,souvent,2,,oui,minecraft:feather
+931,Tapatoès,Poulet cru,souvent,1,,oui,minecraft:chicken
+931,Tapatoès,Baie Zalis,parfois,1,,oui,cobblemon:chilan_berry
+932,Selutin,Calcite,souvent,1,,oui,minecraft:calcite
+932,Selutin,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+933,Amassel,Calcite,souvent,2,,oui,minecraft:calcite
+933,Amassel,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+934,Gigansel,Calcite,souvent,3,,oui,minecraft:calcite
+934,Gigansel,Baie Pocpoc,parfois,1,,oui,cobblemon:passho_berry
+935,Charbambin,Bâton de Blaze,souvent,1,près d’une forteresse ou d’un bastion du Nether,oui,minecraft:blaze_rod
+935,Charbambin,Charbon de bois,souvent,2,,oui,minecraft:charcoal
+935,Charbambin,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+935,Charbambin,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+936,Carmadura,Bâton de Blaze,souvent,2,près d’une forteresse ou d’un bastion du Nether,oui,minecraft:blaze_rod
+936,Carmadura,Charbon de bois,souvent,2,,oui,minecraft:charcoal
+936,Carmadura,Armure de la Fortune,parfois,1,,oui,cobblemon:auspicious_armor
+936,Carmadura,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+936,Carmadura,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+937,Malvalame,Bâton de Blaze,souvent,2,près d’une forteresse ou d’un bastion du Nether,oui,minecraft:blaze_rod
+937,Malvalame,Charbon de bois,souvent,2,,oui,minecraft:charcoal
+937,Malvalame,Bâton de charbon,parfois,1,,oui,cobblemon:charcoal_stick
+937,Malvalame,Armure de la Rancune,parfois,1,,oui,cobblemon:malicious_armor
+937,Malvalame,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+938,Têtampoule,Grelampe ocrée,parfois,1,,oui,minecraft:ochre_froglight
+938,Têtampoule,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+939,Ampibidou,Grelampe ocrée,parfois,1,,oui,minecraft:ochre_froglight
+939,Ampibidou,Baie Repoi,parfois,1,,oui,cobblemon:wepear_berry
+940,Zapétrel,Plume,souvent,1,,oui,minecraft:feather
+940,Zapétrel,Poulet cru,souvent,1,,oui,minecraft:chicken
+940,Zapétrel,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+941,Fulgulairo,Plume,souvent,2,,oui,minecraft:feather
+941,Fulgulairo,Poulet cru,souvent,1,,oui,minecraft:chicken
+941,Fulgulairo,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+941,Fulgulairo,Bec Pointu,parfois,1,,oui,cobblemon:sharp_beak
+942,Grondogue,Os,souvent,1,,oui,minecraft:bone
+942,Grondogue,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+942,Grondogue,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+943,Dogrino,Os,souvent,2,,oui,minecraft:bone
+943,Dogrino,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+943,Dogrino,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+944,Gribouraigne,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+945,Tag-Tag,Baie Nanab,parfois,1,,oui,cobblemon:nanab_berry
+946,Virovent,Buisson mort,souvent,1,,oui,minecraft:dead_bush
+946,Virovent,Bâton,souvent,1,,oui,minecraft:stick
+946,Virovent,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+947,Virevorreur,Buisson mort,souvent,2,,oui,minecraft:dead_bush
+947,Virevorreur,Bâton,souvent,2,,oui,minecraft:stick
+947,Virevorreur,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+948,Terracool,Champignon brun,souvent,1,,oui,minecraft:brown_mushroom
+948,Terracool,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+949,Terracruel,Champignon brun,souvent,2,,oui,minecraft:brown_mushroom
+949,Terracruel,Baie Nanone,parfois,1,,oui,cobblemon:yache_berry
+950,Craparoi,Baie Nanana,parfois,1,,oui,cobblemon:pinap_berry
+951,Pimito,Poireau Rôti,souvent,1,,oui,cobblemon:roasted_leek
+951,Pimito,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+952,Scovilain,Poireau Rôti,souvent,2,,oui,cobblemon:roasted_leek
+952,Scovilain,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+953,Léboulérou,Boue,souvent,1,,oui,minecraft:mud
+954,Bérasca,Perle de l’Ender,souvent,1,,oui,minecraft:ender_pearl
+955,Flotillon,Poulet cru,souvent,1,,oui,minecraft:chicken
+955,Flotillon,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+956,Cléopsytra,Poulet cru,souvent,1,,oui,minecraft:chicken
+956,Cléopsytra,Baie Panga,parfois,1,,oui,cobblemon:tanga_berry
+957,Forgerette,Fer brut,souvent,1,,oui,minecraft:raw_iron
+957,Forgerette,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+958,Forgella,Fer brut,souvent,2,,oui,minecraft:raw_iron
+958,Forgella,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+959,Forgelina,Fer brut,souvent,3,,oui,minecraft:raw_iron
+959,Forgelina,Baie Framby,parfois,1,,oui,cobblemon:razz_berry
+963,Dofin,Morue crue,souvent,1,,oui,minecraft:cod
+964,Superdofin,Morue crue,souvent,2,,oui,minecraft:cod
+965,Vrombi,Pépite de fer,souvent,1,,oui,minecraft:iron_nugget
+965,Vrombi,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+965,Vrombi,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+966,Vrombotor,Pépite de fer,souvent,2,,oui,minecraft:iron_nugget
+966,Vrombotor,Boue Noire,parfois,1,,oui,cobblemon:black_sludge
+966,Vrombotor,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+967,Motorizard,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+968,Ferdeter,Pépite de fer,souvent,2,,oui,minecraft:iron_nugget
+968,Ferdeter,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+969,Germéclat,Éclat d’améthyste,souvent,1,,oui,minecraft:amethyst_shard
+969,Germéclat,Pierrallégée,parfois,1,,oui,cobblemon:float_stone
+969,Germéclat,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+970,Floréclat,Éclat d’améthyste,souvent,2,,oui,minecraft:amethyst_shard
+970,Floréclat,Pierrallégée,parfois,1,,oui,cobblemon:float_stone
+970,Floréclat,Baie Jouca,parfois,1,,oui,cobblemon:shuca_berry
+971,Toutombe,Os,souvent,2,,oui,minecraft:bone
+971,Toutombe,Chair putréfiée,souvent,1,,oui,minecraft:rotten_flesh
+971,Toutombe,Bougie,parfois,1,,oui,minecraft:candle
+971,Toutombe,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+972,Tomberro,Os,souvent,3,,oui,minecraft:bone
+972,Tomberro,Chair putréfiée,souvent,2,,oui,minecraft:rotten_flesh
+972,Tomberro,Baie Sédra,parfois,1,,oui,cobblemon:kasib_berry
+973,Flamenroule,Plume,souvent,2,,oui,minecraft:feather
+973,Flamenroule,Poulet cru,souvent,1,,oui,minecraft:chicken
+973,Flamenroule,Plume Enchantée,parfois,1,,oui,cobblemon:fairy_feather
+973,Flamenroule,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+974,Piétacé,Bloc d’os,souvent,1,,oui,minecraft:bone_block
+974,Piétacé,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+975,Balbalèze,Bloc d’os,souvent,2,,oui,minecraft:bone_block
+975,Balbalèze,Baie Willia,parfois,1,,oui,cobblemon:aspear_berry
+976,Délestin,Morue crue,souvent,3,,oui,minecraft:cod
+976,Délestin,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+977,Oyacata,Saumon cru,souvent,1,,oui,minecraft:salmon
+977,Oyacata,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+978,Nigirigon,Saumon cru,souvent,1,,oui,minecraft:salmon
+978,Nigirigon,Poudre d’os,parfois,1,,oui,minecraft:bone_meal
+978,Nigirigon,Baie Fraigo,parfois,1,,oui,cobblemon:haban_berry
+979,Courrousinge,Bandeau Muscle,parfois,1,,oui,cobblemon:muscle_band
+979,Courrousinge,Baie Yapap,parfois,1,,oui,cobblemon:payapa_berry
+980,Terraiste,Motte d’argile,souvent,2,,oui,minecraft:clay_ball
+980,Terraiste,Baie Pêcha,parfois,1,,oui,cobblemon:pecha_berry
+981,Farigiraf,Cuir,souvent,2,,oui,minecraft:leather
+981,Farigiraf,Baie Kika,parfois,1,,oui,cobblemon:persim_berry
+981,Farigiraf,Croc Rasoir,parfois,1,,oui,cobblemon:razor_fang
+982,Deusolourdo,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+982,Deusolourdo,Casque Brut,parfois,1,,oui,cobblemon:rocky_helmet
+983,Scalpereur,Baie Ceriz,parfois,1,,oui,cobblemon:cheri_berry
+983,Scalpereur,Casque Brut,parfois,1,,oui,cobblemon:rocky_helmet
+999,Mordudor,Pièce Relique,souvent,48,,oui,cobblemon:relic_coin
+999,Mordudor (Forme Marche),Pièce Relique,souvent,1,,oui,cobblemon:relic_coin
+1000,Gromago,Pièce Relique,souvent,48,,non,cobblemon:relic_coin
+1012,Poltchageist,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
+1013,Théffroyable,Baie Fraive,parfois,1,,oui,cobblemon:rawst_berry
