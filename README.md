@@ -22,6 +22,8 @@ Où apparaît chaque Pokémon, ce qu'il lâche, les recettes, les CT, les habita
 
 UTF-8, séparateur virgule · UTF-8, comma-separated.
 
+**Pour un bot ou un site · For a bot or a website:** les mêmes données en JSON, à charger directement depuis une adresse · the same data in JSON, ready to load from a URL: [cobblemon-data](https://github.com/NYL3E/cobblemon-data).
+
 ## Ce qu'il faut savoir
 
 - Les données viennent du jar de Cobblemon 1.8.4 pour Minecraft 1.21.1, sans addon. Sur un serveur ou dans un modpack, un datapack peut tout changer.
@@ -41,6 +43,7 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - [Tous les crafts, grille par grille](https://pokerayou.academy/crafts/)
 - [Ce que lâche chaque Pokémon](https://pokerayou.academy/guides/butin-pokemon-cobblemon/)
 - [Les 51 habitats en images](https://pokerayou.academy/pokedex/habitats/)
+- [Les 64 formes régionales : où les trouver, comment y évoluer](https://pokerayou.academy/guides/formes-regionales-cobblemon/)
 - [Vérifier son dossier mods](https://pokerayou.academy/outils/verificateur-de-mods/) : l'outil dit lesquels ne vont pas avec Cobblemon 1.8.4. Rien n'est envoyé.
 - [Tous les guides en français](https://pokerayou.academy/guides/)
 
@@ -58,7 +61,7 @@ Une erreur ? Ouvre une *issue* avec le nom du Pokémon ou du mod et la ligne con
 - **Mods.** Each file is compared with the Cobblemon code, not played. "compatible" means that it accepts 1.8.4 and that everything it calls still exists; "may crash" means that it starts, then calls code that is gone.
 - Ride speeds are computed from the mod's settings, not timed in game.
 
-**Easier to read:** [every spawn location](https://pokerayou.academy/en/cobblemon-spawn-locations/) · [the spreadsheet explained](https://pokerayou.academy/en/cobblemon-spreadsheet/) · [crafting recipes with their grids](https://pokerayou.academy/en/cobblemon-crafting-recipes/) · [drops](https://pokerayou.academy/en/cobblemon-drops/) · [TM recipes](https://pokerayou.academy/en/cobblemon-tm-recipes/) · [mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/)
+**Easier to read:** [every spawn location](https://pokerayou.academy/en/cobblemon-spawn-locations/) · [the spreadsheet explained](https://pokerayou.academy/en/cobblemon-spreadsheet/) · [crafting recipes with their grids](https://pokerayou.academy/en/cobblemon-crafting-recipes/) · [drops](https://pokerayou.academy/en/cobblemon-drops/) · [TM recipes](https://pokerayou.academy/en/cobblemon-tm-recipes/) · [the 51 habitats](https://pokerayou.academy/en/cobblemon-habitats/) · [regional forms](https://pokerayou.academy/en/cobblemon-regional-forms/) · [mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/)
 
 **Fixed on December 22, 2026.** The first spawn table gave 255 Pokémon the maximum level of their whole herd: use the new one above. In the mod list, Cobblemon Quests 1.2.0 and Wiki Cobblemon 1.4.0b go from "works" to "may crash".
 
