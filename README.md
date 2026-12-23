@@ -9,6 +9,7 @@ Où apparaît chaque Pokémon, comment il évolue, ce qu'il lâche, les recettes
 | Français | English | Contenu · What's inside |
 |---|---|---|
 | [Tableur Excel](cobblemon-1.8.4-tableur.xlsx) | [Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx) | Toutes les tables dans un seul fichier, avec des filtres · every table in one file, with filters |
+| [Dans Google Sheets](https://docs.google.com/spreadsheets/d/1SRtEdvVSNI_c8IdrUQ9pkFFwGDf8mbM0IPs8hNyMeCg/edit?usp=sharing) | [In Google Sheets](https://docs.google.com/spreadsheets/d/1JxE57_Lq6D9bBu2fEJ08BXCE3ObPvO4CJOOyfcPY0Bc/edit?usp=sharing) | Le même classeur, en ligne et sans compte · the same workbook, online, no account needed |
 | [Apparitions](fr/cobblemon-1.8.4-apparitions.csv) | [Spawns](en/cobblemon-1.8.4-spawns.csv) | Les 5 176 règles du mod, une ligne par Pokémon (8 716 lignes) · the mod's 5,176 spawn rules, one row per Pokémon (8,716 rows) |
 | [Où et quand, en une phrase](spawns-cobblemon-1.8.4-fr-en.csv) | [Where and when, in one sentence](spawns-cobblemon-1.8.4-fr-en.csv) | Les 876 Pokémon sauvages : biomes, heure, météo, hauteur, niveaux (1 494 lignes) · all 876 wild Pokémon: biomes, time, weather, height, levels (1,494 rows) |
 | [Évolutions](cobblemon-1.8.4-evolutions.csv) | [Evolutions](cobblemon-1.8.4-evolutions.csv) | Les 692 évolutions : niveau, objet, échange, bonheur, moment, et une phrase qui résume · all 692 evolutions: level, item, trade, friendship, time, and one sentence that sums it up |
@@ -37,6 +38,7 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - **Évolutions.** Aucun niveau à gagner quand la phrase n'en donne pas : dès que les conditions sont remplies, le jeu propose l'évolution, hors combat.
 - **Structures.** Pour trois ruines de grotte (Arche effritée, Crypte des profondeurs, Arche enracinée), `/locate` ne marche pas : le jeu les pose comme du terrain. La table donne la commande qui marche.
 - **Montures.** Les vitesses sont calculées depuis les réglages du mod, pas chronométrées en jeu.
+- **La feuille de l'équipe de Cobblemon.** Elle partage [ses propres feuilles](https://drive.google.com/drive/folders/10MaF_o9llEstfYKD-WRA8EXWUfHiVqAG), en anglais, avec les poids d'apparition que nous ne donnons pas. Comparée le 23 décembre 2026 aux fichiers dont viennent ces tables : les 2 059 hordes et les 2 054 lignes d'habitats sont les mêmes, comme les apparitions hors horde de 865 Pokémon sur 874. Huit autres n'en diffèrent que par des variantes réunies sur une ligne. Une vraie différence : Malamandre a quatre règles de Poké Snack dans la feuille, aucune dans les fichiers de la 1.8.4.
 
 **Correction du 23 décembre 2026.** Dans la liste des mods, Cobblemon UI Tweaks 1.0.7 et Legendary Monuments passent de « compatible » à « peut planter » : le premier plante à l'ouverture des statistiques, le second à la fin d'un combat gagné contre un dresseur. Les deux tableurs Excel sont corrigés aussi.
 
