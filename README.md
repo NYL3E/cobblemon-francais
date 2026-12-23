@@ -55,6 +55,8 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - [Les 51 habitats en images](https://pokerayou.academy/pokedex/habitats/)
 - [Les 64 formes régionales : où les trouver, comment y évoluer](https://pokerayou.academy/guides/formes-regionales-cobblemon/)
 - [Vérifier son dossier mods](https://pokerayou.academy/outils/verificateur-de-mods/) : l'outil dit lesquels ne vont pas avec Cobblemon 1.8.4. Rien n'est envoyé. Il fait aussi un écusson pour la page d'un mod.
+- [Régler Cobblemon](https://pokerayou.academy/outils/reglages-cobblemon/) : ce que fait chacun des 118 réglages de `main.json`, et un contrôle de ton fichier avant de lancer le jeu. Rien n'est envoyé.
+- [Calculer ses chances de capture](https://pokerayou.academy/outils/taux-de-capture/), et [les 46 recettes de Balls](https://pokerayou.academy/guides/poke-balls-noigrumes-cobblemon/), dont trois ont changé avec la 1.7
 - [Lire un rapport de plantage](https://pokerayou.academy/outils/rapport-de-plantage/) : quel mod a fait planter le jeu, et quoi faire. Rien n'est envoyé.
 - [Interroger ces données avec ton IA](https://pokerayou.academy/donnees/#ia) : Claude, Codex, Gemini CLI ou Cursor répondent d'après ces tables, avec un petit programme gratuit ([cobblemon-mcp](https://github.com/NYL3E/cobblemon-mcp)). Les noms français marchent.
 - [Tous les guides en français](https://pokerayou.academy/guides/)
