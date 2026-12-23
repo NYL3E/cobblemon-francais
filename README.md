@@ -1,8 +1,8 @@
 # Cobblemon 1.8.4 : toutes les données du jeu, en français et en anglais
 
-Où apparaît chaque Pokémon, ce qu'il lâche, les recettes, les CT, les habitats, les montures, les noms et les mods qui vont avec la 1.8.4. Des tableurs Excel et des tables CSV, pour les joueurs, les bots Discord, les tableurs et les sites.
+Où apparaît chaque Pokémon, comment il évolue, ce qu'il lâche, les recettes, les CT, les habitats, les structures, les montures, les noms et les mods qui vont avec la 1.8.4. Des tableurs Excel et des tables CSV, pour les joueurs, les bots Discord, les tableurs et les sites.
 
-**English:** where every Pokémon spawns, what it drops, crafting recipes, TMs, habitats, rides, names and compatible mods for Cobblemon 1.8.4. Excel workbooks and CSV files. [Jump to the English part](#in-english).
+**English:** where every Pokémon spawns, how it evolves, what it drops, crafting recipes, TMs, habitats, structures, rides, names and compatible mods for Cobblemon 1.8.4. Excel workbooks and CSV files. [Jump to the English part](#in-english).
 
 ## Les fichiers · The files
 
@@ -11,10 +11,12 @@ Où apparaît chaque Pokémon, ce qu'il lâche, les recettes, les CT, les habita
 | [Tableur Excel](cobblemon-1.8.4-tableur.xlsx) | [Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx) | Toutes les tables dans un seul fichier, avec des filtres · every table in one file, with filters |
 | [Apparitions](fr/cobblemon-1.8.4-apparitions.csv) | [Spawns](en/cobblemon-1.8.4-spawns.csv) | Les 5 176 règles du mod, une ligne par Pokémon (8 716 lignes) · the mod's 5,176 spawn rules, one row per Pokémon (8,716 rows) |
 | [Où et quand, en une phrase](spawns-cobblemon-1.8.4-fr-en.csv) | [Where and when, in one sentence](spawns-cobblemon-1.8.4-fr-en.csv) | Les 876 Pokémon sauvages : biomes, heure, météo, hauteur, niveaux (1 495 lignes) · all 876 wild Pokémon: biomes, time, weather, height, levels (1,495 rows) |
+| [Évolutions](cobblemon-1.8.4-evolutions.csv) | [Evolutions](cobblemon-1.8.4-evolutions.csv) | Les 692 évolutions : niveau, objet, échange, bonheur, moment, et une phrase qui résume · all 692 evolutions: level, item, trade, friendship, time, and one sentence that sums it up |
 | [Butins](fr/cobblemon-1.8.4-butins.csv) | [Drops](en/cobblemon-1.8.4-drops.csv) | Ce que chaque Pokémon lâche · what each Pokémon drops |
 | [Recettes](fr/cobblemon-1.8.4-recettes.csv) | [Recipes](en/cobblemon-1.8.4-recipes.csv) | Établi, marmite, four, alambic, table de forge · crafting table, campfire pot, furnace, brewing stand, smithing table |
 | [CT](fr/cobblemon-1.8.4-ct.csv) | [TMs](en/cobblemon-1.8.4-tms.csv) | Les 334 CT : recette, comment la débloquer, un Pokémon sauvage qui la débloque · all 334 TMs: recipe, how to unlock it, a wild Pokémon that unlocks it |
 | [Habitats](fr/cobblemon-1.8.4-habitats.csv) | [Habitats](en/cobblemon-1.8.4-habitats.csv) | Les 51 habitats de la 1.8 et leurs Pokémon · the 51 habitats added in 1.8 and their Pokémon |
+| [Structures](cobblemon-1.8.4-structures.csv) | [Structures](cobblemon-1.8.4-structures.csv) | Les 36 ruines, tours et bateaux du mod : biomes, profondeur, commande, contenu · the mod's 36 ruins, towers and boats: biomes, depth, command, contents |
 | [Montures](fr/cobblemon-1.8.4-montures.csv) | [Rides](en/cobblemon-1.8.4-rides.csv) | Les 95 Pokémon montables : milieu, places, statistiques, vitesse · the 95 rideable Pokémon: land, air or water, seats, stats, speed |
 | [Noms](fr/cobblemon-1.8.4-noms.csv) | [Names](en/cobblemon-1.8.4-names.csv) | Nom français, nom anglais, nom à taper dans les commandes · French name, English name, command name |
 | [Noms et shiny](pokemon-cobblemon-noms-fr-en.csv) | | 1 023 espèces, avec ce que le shiny change (en français) · French-language list of what each shiny changes |
@@ -32,7 +34,11 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - **Rareté.** Ce sont les catégories du jeu (commun, peu commun, rare, ultra-rare, et « boss » pour les Barons). Aucune probabilité n'est donnée.
 - **Légendaires.** Aucun n'a de règle d'apparition dans Cobblemon seul, pas plus que les fabuleux, les Ultra-Chimères et les Pokémon Paradoxe : ils ne figurent donc pas dans la table.
 - **Mods.** Chaque fichier est comparé au code, sans y jouer. « compatible » : il accepte la 1.8.4 et tout ce qu'il appelle existe encore. « peut planter » : il démarre, puis appelle du code qui a disparu.
+- **Évolutions.** Aucun niveau à gagner quand la phrase n'en donne pas : dès que les conditions sont remplies, le jeu propose l'évolution, hors combat.
+- **Structures.** Pour trois ruines de grotte (Arche effritée, Crypte des profondeurs, Arche enracinée), `/locate` ne marche pas : le jeu les pose comme du terrain. La table donne la commande qui marche.
 - **Montures.** Les vitesses sont calculées depuis les réglages du mod, pas chronométrées en jeu.
+
+**Correction du 23 décembre 2026.** Dans la liste des mods, Cobblemon UI Tweaks 1.0.7 et Legendary Monuments passent de « compatible » à « peut planter » : le premier plante à l'ouverture des statistiques, le second à la fin d'un combat gagné contre un dresseur. Les deux tableurs Excel sont corrigés aussi.
 
 **Corrections du 22 décembre 2026.** L'ancienne table `apparitions-cobblemon-1.8.4-fr.csv` donnait à 255 Pokémon le niveau maximum de toute leur horde (Bulbizarre jusqu'à 53, au lieu de 32) et nommait mal trois zones. Elle est remplacée par la table des apparitions ci-dessus : reprends-la si tu l'avais téléchargée. Dans la liste des mods, Cobblemon Quests 1.2.0 et Wiki Cobblemon 1.4.0b passent de « compatible » à « peut planter ».
 
@@ -41,10 +47,13 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - [Où trouver chaque Pokémon](https://pokerayou.academy/guides/apparitions-cobblemon/), avec recherche par nom et par biome
 - [Le tableur et ses explications](https://pokerayou.academy/donnees/)
 - [Tous les crafts, grille par grille](https://pokerayou.academy/crafts/)
+- [Comment évolue chaque Pokémon](https://pokerayou.academy/guides/evolution-cobblemon/)
+- [Les 36 structures en images](https://pokerayou.academy/guides/structures-cobblemon/)
 - [Ce que lâche chaque Pokémon](https://pokerayou.academy/guides/butin-pokemon-cobblemon/)
 - [Les 51 habitats en images](https://pokerayou.academy/pokedex/habitats/)
 - [Les 64 formes régionales : où les trouver, comment y évoluer](https://pokerayou.academy/guides/formes-regionales-cobblemon/)
-- [Vérifier son dossier mods](https://pokerayou.academy/outils/verificateur-de-mods/) : l'outil dit lesquels ne vont pas avec Cobblemon 1.8.4. Rien n'est envoyé.
+- [Vérifier son dossier mods](https://pokerayou.academy/outils/verificateur-de-mods/) : l'outil dit lesquels ne vont pas avec Cobblemon 1.8.4. Rien n'est envoyé. Il fait aussi un écusson pour la page d'un mod.
+- [Lire un rapport de plantage](https://pokerayou.academy/outils/rapport-de-plantage/) : quel mod a fait planter le jeu, et quoi faire. Rien n'est envoyé.
 - [Tous les guides en français](https://pokerayou.academy/guides/)
 
 Données préparées par l'équipe de [PokéNyle](https://pokerayou.academy/), serveur Minecraft Cobblemon français, gratuit. Projet indépendant, non affilié à l'équipe de Cobblemon, à Mojang, à Nintendo ni à The Pokémon Company.
@@ -59,11 +68,17 @@ Une erreur ? Ouvre une *issue* avec le nom du Pokémon ou du mod et la ligne con
 - **Legendaries**, mythicals, Ultra Beasts and Paradox Pokémon have no spawn rule in Cobblemon alone, so they are not listed.
 - **Rarity** is the game's own bucket (common, uncommon, rare, ultra-rare, and "boss" for Alphas). No probability is given.
 - **Mods.** Each file is compared with the Cobblemon code, not played. "compatible" means that it accepts 1.8.4 and that everything it calls still exists; "may crash" means that it starts, then calls code that is gone.
+- **Evolutions.** When the sentence names no level, the Pokémon does not need to gain one: the game offers the evolution as soon as the conditions are met, out of battle.
+- **Structures.** `/locate` does not find three cave ruins (Crumbling arch, Deep crypt, Rooted arch), because the game places them as terrain. The table gives the command that works.
 - Ride speeds are computed from the mod's settings, not timed in game.
 
-**Easier to read:** [every spawn location](https://pokerayou.academy/en/cobblemon-spawn-locations/) · [the spreadsheet explained](https://pokerayou.academy/en/cobblemon-spreadsheet/) · [crafting recipes with their grids](https://pokerayou.academy/en/cobblemon-crafting-recipes/) · [drops](https://pokerayou.academy/en/cobblemon-drops/) · [TM recipes](https://pokerayou.academy/en/cobblemon-tm-recipes/) · [the 51 habitats](https://pokerayou.academy/en/cobblemon-habitats/) · [regional forms](https://pokerayou.academy/en/cobblemon-regional-forms/) · [mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/)
+**Easier to read:** [how every Pokémon evolves](https://pokerayou.academy/en/cobblemon-evolution-guide/) · [the 36 structures in pictures](https://pokerayou.academy/en/cobblemon-structures/) · [every spawn location](https://pokerayou.academy/en/cobblemon-spawn-locations/) · [the spreadsheet explained](https://pokerayou.academy/en/cobblemon-spreadsheet/) · [crafting recipes with their grids](https://pokerayou.academy/en/cobblemon-crafting-recipes/) · [drops](https://pokerayou.academy/en/cobblemon-drops/) · [TM recipes](https://pokerayou.academy/en/cobblemon-tm-recipes/) · [the 51 habitats](https://pokerayou.academy/en/cobblemon-habitats/) · [regional forms](https://pokerayou.academy/en/cobblemon-regional-forms/) · [mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/)
+
+**Fixed on December 23, 2026.** In the mod list, Cobblemon UI Tweaks 1.0.7 and Legendary Monuments go from "works" to "may crash": the first crashes when you open the stats, the second at the end of a battle won against a trainer. Both Excel workbooks are fixed too.
 
 **Fixed on December 22, 2026.** The first spawn table gave 255 Pokémon the maximum level of their whole herd: use the new one above. In the mod list, Cobblemon Quests 1.2.0 and Wiki Cobblemon 1.4.0b go from "works" to "may crash".
+
+**Looking for add-ons?** [awesome-cobblemon](https://github.com/NYL3E/awesome-cobblemon) lists the ones that work with Cobblemon 1.8.4, and the ones that crash. **Game crashed?** Drop the report in our [crash log reader](https://pokerayou.academy/en/cobblemon-crash-log-reader/): it names the mod at fault, in your browser.
 
 Found a mistake? Open an issue with the name of the Pokémon or the mod.
 
