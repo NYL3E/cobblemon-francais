@@ -54,6 +54,7 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - [Les 64 formes régionales : où les trouver, comment y évoluer](https://pokerayou.academy/guides/formes-regionales-cobblemon/)
 - [Vérifier son dossier mods](https://pokerayou.academy/outils/verificateur-de-mods/) : l'outil dit lesquels ne vont pas avec Cobblemon 1.8.4. Rien n'est envoyé. Il fait aussi un écusson pour la page d'un mod.
 - [Lire un rapport de plantage](https://pokerayou.academy/outils/rapport-de-plantage/) : quel mod a fait planter le jeu, et quoi faire. Rien n'est envoyé.
+- [Interroger ces données avec ton IA](https://pokerayou.academy/donnees/#ia) : Claude, Codex, Gemini CLI ou Cursor répondent d'après ces tables, avec un petit programme gratuit ([cobblemon-mcp](https://github.com/NYL3E/cobblemon-mcp)). Les noms français marchent.
 - [Tous les guides en français](https://pokerayou.academy/guides/)
 
 Données préparées par l'équipe de [PokéNyle](https://pokerayou.academy/), serveur Minecraft Cobblemon français, gratuit. Projet indépendant, non affilié à l'équipe de Cobblemon, à Mojang, à Nintendo ni à The Pokémon Company.
@@ -78,7 +79,7 @@ Une erreur ? Ouvre une *issue* avec le nom du Pokémon ou du mod et la ligne con
 
 **Fixed on December 22, 2026.** The first spawn table gave 255 Pokémon the maximum level of their whole herd: use the new one above. In the mod list, Cobblemon Quests 1.2.0 and Wiki Cobblemon 1.4.0b go from "works" to "may crash".
 
-**Looking for add-ons?** [awesome-cobblemon](https://github.com/NYL3E/awesome-cobblemon) lists the ones that work with Cobblemon 1.8.4, and the ones that crash. **Game crashed?** Drop the report in our [crash log reader](https://pokerayou.academy/en/cobblemon-crash-log-reader/): it names the mod at fault, in your browser.
+**Looking for add-ons?** [awesome-cobblemon](https://github.com/NYL3E/awesome-cobblemon) lists the ones that work with Cobblemon 1.8.4, and the ones that crash. **Game crashed?** Drop the report in our [crash log reader](https://pokerayou.academy/en/cobblemon-crash-log-reader/): it names the mod at fault, in your browser. **Prefer to ask an AI assistant?** The [Cobblemon MCP server](https://github.com/NYL3E/cobblemon-mcp) lets Claude, Codex, Gemini CLI or Cursor read these tables.
 
 Found a mistake? Open an issue with the name of the Pokémon or the mod.
 
