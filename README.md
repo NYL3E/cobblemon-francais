@@ -10,7 +10,7 @@ Où apparaît chaque Pokémon, comment il évolue, ce qu'il lâche, les recettes
 |---|---|---|
 | [Tableur Excel](cobblemon-1.8.4-tableur.xlsx) | [Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx) | Toutes les tables dans un seul fichier, avec des filtres · every table in one file, with filters |
 | [Apparitions](fr/cobblemon-1.8.4-apparitions.csv) | [Spawns](en/cobblemon-1.8.4-spawns.csv) | Les 5 176 règles du mod, une ligne par Pokémon (8 716 lignes) · the mod's 5,176 spawn rules, one row per Pokémon (8,716 rows) |
-| [Où et quand, en une phrase](spawns-cobblemon-1.8.4-fr-en.csv) | [Where and when, in one sentence](spawns-cobblemon-1.8.4-fr-en.csv) | Les 876 Pokémon sauvages : biomes, heure, météo, hauteur, niveaux (1 495 lignes) · all 876 wild Pokémon: biomes, time, weather, height, levels (1,495 rows) |
+| [Où et quand, en une phrase](spawns-cobblemon-1.8.4-fr-en.csv) | [Where and when, in one sentence](spawns-cobblemon-1.8.4-fr-en.csv) | Les 876 Pokémon sauvages : biomes, heure, météo, hauteur, niveaux (1 494 lignes) · all 876 wild Pokémon: biomes, time, weather, height, levels (1,494 rows) |
 | [Évolutions](cobblemon-1.8.4-evolutions.csv) | [Evolutions](cobblemon-1.8.4-evolutions.csv) | Les 692 évolutions : niveau, objet, échange, bonheur, moment, et une phrase qui résume · all 692 evolutions: level, item, trade, friendship, time, and one sentence that sums it up |
 | [Butins](fr/cobblemon-1.8.4-butins.csv) | [Drops](en/cobblemon-1.8.4-drops.csv) | Ce que chaque Pokémon lâche · what each Pokémon drops |
 | [Recettes](fr/cobblemon-1.8.4-recettes.csv) | [Recipes](en/cobblemon-1.8.4-recipes.csv) | Établi, marmite, four, alambic, table de forge · crafting table, campfire pot, furnace, brewing stand, smithing table |
