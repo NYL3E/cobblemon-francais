@@ -54,6 +54,7 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - [Ce que lâche chaque Pokémon](https://pokerayou.academy/guides/butin-pokemon-cobblemon/)
 - [Les 51 habitats en images](https://pokerayou.academy/pokedex/habitats/)
 - [Les 64 formes régionales : où les trouver, comment y évoluer](https://pokerayou.academy/guides/formes-regionales-cobblemon/)
+- [Trois exercices corrigés pour le lycée](https://pokerayou.academy/donnees/tp-nsi-pokemon/), au tableur, en Python et en SQL, sur ces tables (SNT et NSI)
 - [Vérifier son dossier mods](https://pokerayou.academy/outils/verificateur-de-mods/) : l'outil dit lesquels ne vont pas avec Cobblemon 1.8.4. Rien n'est envoyé. Il fait aussi un écusson pour la page d'un mod.
 - [Régler Cobblemon](https://pokerayou.academy/outils/reglages-cobblemon/) : ce que fait chacun des 118 réglages de `main.json`, et un contrôle de ton fichier avant de lancer le jeu. Rien n'est envoyé.
 - [Calculer ses chances de capture](https://pokerayou.academy/outils/taux-de-capture/), et [les 46 recettes de Balls](https://pokerayou.academy/guides/poke-balls-noigrumes-cobblemon/), dont trois ont changé avec la 1.7
