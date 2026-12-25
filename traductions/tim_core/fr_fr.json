@@ -1,0 +1,13 @@
+{
+  "tim_core.feedback.reserved": "%1$s est réservé à %2$s.",
+  "tim_core.bits.someone_else": "quelqu’un d’autre",
+  "tim_core.buckets.common": "commun",
+  "tim_core.buckets.uncommon": "peu commun",
+  "tim_core.buckets.rare": "rare",
+  "tim_core.buckets.ultra_rare": "ultra-rare",
+  "tim_core.buckets.boss": "boss",
+  "tim_core.buckets.unknown": "de rareté inconnue",
+  "tim_core.result.success": "Réussite",
+  "tim_core.result.failure": "Échec",
+  "tim_core.pc_and_party_full": "Votre PC et votre équipe sont pleins."
+}

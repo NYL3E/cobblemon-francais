@@ -1,0 +1,12 @@
+{
+  "text.autoconfig.cobblemonrizetweaks.title": "Réglages de Cobblemon RIzeTweaks",
+  "text.autoconfig.cobblemonrizetweaks.category.RIzeTweaks": "RIzeTweaks",
+  "text.autoconfig.cobblemonrizetweaks.option.pcBoxJump": "Aller à une Boîte par son numéro",
+  "text.autoconfig.cobblemonrizetweaks.option.HAHightlighter": "Signaler les talents cachés",
+  "text.autoconfig.cobblemonrizetweaks.option.typeChanges": "Suivre les changements de type",
+  "text.autoconfig.cobblemonrizetweaks.option.summaryTabScroll": "Changer d’onglet à la molette",
+  "text.autoconfig.cobblemonrizetweaks.option.battleGUIStyle": "Aide sur les capacités en combat",
+
+  "key.cobblemonrizetweaks.jumpPCBox": "Aller à une Boîte (maintenir)",
+  "key.categories.cobblemonrizetweaks": "RIzeTweaks"
+}

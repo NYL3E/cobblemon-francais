@@ -1,0 +1,13 @@
+{
+  "cobblemon_ui_tweaks.portrait.pokemon.form": "Forme : %1$s",
+  "cobblemon_ui_tweaks.portrait.pokemon.trainer": "Dresseur : %1$s",
+  "cobblemon_ui_tweaks.portrait.pokemon.trainer.not_applicable": "Dresseur : aucun",
+  "cobblemon_ui_tweaks.move.base_power": "Puissance : %1$s",
+  "cobblemon_ui_tweaks.move.base_power.not_applicable": "Puissance : aucune",
+  "cobblemon_ui_tweaks.move.accuracy": "Précision : %1$s",
+  "cobblemon_ui_tweaks.move.accuracy.cant_miss": "Précision : ne rate jamais",
+  "cobblemon_ui_tweaks.move.effectiveness.immune": "Efficacité : aucun effet",
+  "cobblemon_ui_tweaks.move.effectiveness.not_very_effective": "Efficacité : peu efficace (%1$s)",
+  "cobblemon_ui_tweaks.move.effectiveness.super_effective": "Efficacité : super efficace (%1$s)",
+  "cobblemon_ui_tweaks.move.effectiveness.neutral": "Efficacité : normale"
+}

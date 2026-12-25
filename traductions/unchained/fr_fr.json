@@ -1,0 +1,20 @@
+{
+  "unchained.notification.hidden.spawn": "Votre chasse attire un %2$s (%1$s) au talent caché !",
+  "unchained.notification.hidden.fish": "Votre pêche ramène un %2$s (%1$s) au talent caché !",
+  "unchained.notification.hidden.egg": "Vos bons soins ont fait ressortir le talent caché de votre %2$s (%1$s) !",
+  "unchained.notification.hidden.resurrection": "Votre maîtrise technique a éveillé le talent caché de votre %2$s (%1$s) ressuscité !",
+  "unchained.notification.hidden.capture": "Le lien entre vous et votre %2$s (%1$s) révèle son talent caché !",
+  "unchained.notification.hidden.snack": "La qualité de votre Poké Snack attire un %2$s (%1$s) au talent caché !",
+  "unchained.notification.iv.spawn": "Votre chasse attire un %2$s (%1$s) aux IV parfaits !",
+  "unchained.notification.iv.fish": "Votre pêche ramène un %2$s (%1$s) aux IV parfaits !",
+  "unchained.notification.iv.egg": "Vos bons soins ont fait ressortir des IV parfaits chez votre %2$s (%1$s) !",
+  "unchained.notification.iv.resurrection": "Votre maîtrise technique a éveillé des IV parfaits chez votre %2$s (%1$s) ressuscité !",
+  "unchained.notification.iv.capture": "Le lien entre vous et votre %2$s (%1$s) révèle des IV parfaits !",
+  "unchained.notification.iv.snack": "La qualité de votre Poké Snack attire un %2$s (%1$s) aux IV parfaits !",
+  "unchained.notification.shiny.spawn": "Votre chasse attire un %2$s (%1$s) chromatique !",
+  "unchained.notification.shiny.fish": "Votre pêche ramène un %2$s (%1$s) chromatique !",
+  "unchained.notification.shiny.egg": "Vos bons soins ont fait naître un %2$s (%1$s) chromatique !",
+  "unchained.notification.shiny.resurrection": "Votre maîtrise technique a éveillé un %2$s (%1$s) chromatique !",
+  "unchained.notification.shiny.capture": "Le lien entre vous et votre %2$s (%1$s) révèle ses couleurs chromatiques !",
+  "unchained.notification.shiny.snack": "La qualité de votre Poké Snack attire un %2$s (%1$s) chromatique !"
+}

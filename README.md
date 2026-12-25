@@ -25,6 +25,8 @@ Où apparaît chaque Pokémon, comment il évolue, ce qu'il lâche, les recettes
 
 UTF-8, séparateur virgule · UTF-8, comma-separated.
 
+**Les textes français de 13 extensions · French language files for 13 add-ons:** des fichiers `fr_fr.json` prêts pour les auteurs de mods · ready for mod authors to use: [traductions](traductions).
+
 **Pour un bot ou un site · For a bot or a website:** les mêmes données en JSON, à charger directement depuis une adresse · the same data in JSON, ready to load from a URL: [cobblemon-data](https://github.com/NYL3E/cobblemon-data).
 
 ## Ce qu'il faut savoir

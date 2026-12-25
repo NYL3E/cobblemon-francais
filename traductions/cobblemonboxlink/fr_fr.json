@@ -1,0 +1,14 @@
+{
+  "item.cobblemonboxlink.box_link": "Boîte Pokémon",
+  "item.cobblemonboxlink.box_link.desc": "Donne accès à vos Boîtes du PC à tout moment, où que vous soyez.",
+  "item.cobblemonboxlink.box_link.desc2": "Appuyez sur « %s » pour ouvrir le PC.",
+
+  "key.cobblemonboxlink.category": "Cobblemon Box Link",
+  "key.cobblemonboxlink.open_pc.desc": "Ouvrir le PC",
+  "cobblemonboxlink.key_open_pc.no_box_link": "Vous n’avez pas de Boîte Pokémon",
+  "cobblemonboxlink.message.box_link_not_required": "Dans ce monde, le PC s’ouvre sans Boîte Pokémon.\nAppuyez sur « %s » pour ouvrir le PC.",
+
+  "curios.identifier.box_link": "Boîte Pokémon",
+  "trinkets.slot.legs.box_link": "Boîte Pokémon",
+  "accessories.slot.box_link": "Boîte Pokémon"
+}
