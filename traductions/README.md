@@ -9,7 +9,7 @@ Ready-to-use `fr_fr.json` files for add-ons that ship no French yet, or only par
 | [Cobblemon PokeNav](https://modrinth.com/mod/cobblemon-pokenav) | [cobblenav/fr_fr.json](cobblenav/fr_fr.json) | 618 | [`06abe34`](https://github.com/MeAlam1/cobblenav/tree/06abe348b6/common/src/main/resources/assets/cobblenav/lang), December 24, 2026 |
 | [MoreCobblemonTweaks](https://modrinth.com/mod/more-cobblemon-tweaks) | [more_cobblemon_tweaks/fr_fr.json](more_cobblemon_tweaks/fr_fr.json) | 72 | [`3216c54`](https://github.com/JustAHuman-xD/MoreCobblemonTweaks/tree/3216c54990/common/src/main/resources/assets/more_cobblemon_tweaks/lang), October 19, 2026 |
 | [Cobblemon Tim Core](https://modrinth.com/mod/cobblemon-tim-core) | [tim_core/fr_fr.json](tim_core/fr_fr.json) | 11 | [`d2a130f`](https://github.com/timinc-cobble/cobblemon-tim-core/tree/d2a130fba9/common/src/main/resources/assets/tim_core/lang), December 16, 2026 |
-| [Cobblemon Raid Dens](https://modrinth.com/mod/cobblemonraiddens) | [cobblemonraiddens/fr_fr.json](cobblemonraiddens/fr_fr.json) | 80 new, 157 already there | [`88d53a2`](https://github.com/necro50n3/cobblemon-raiddens/tree/88d53a218e/common/src/main/resources/assets/cobblemonraiddens/lang), December 18, 2026 |
+| [Cobblemon Raid Dens](https://modrinth.com/mod/cobblemonraiddens) | [cobblemonraiddens/fr_fr.json](cobblemonraiddens/fr_fr.json) | 80 new, 157 already there | [0.14.11+1.21.1](https://modrinth.com/mod/cobblemonraiddens/version/u13EdYV8) as published, December 24, 2026 |
 | [Cobblemon UI Tweaks](https://modrinth.com/mod/cobblemon-ui-tweaks) | [cobblemon-ui-tweaks/fr_fr.json](cobblemon-ui-tweaks/fr_fr.json) | 11 | [`43fde30`](https://github.com/landon-wills/cobblemon-ui-tweaks/tree/43fde30b17/src/main/resources/assets/cobblemon-ui-tweaks/lang), July 16, 2024 |
 | [Cobblemon Spawn Notification](https://modrinth.com/mod/cobblemon-spawn-notification) | [spawn_notification/fr_fr.json](spawn_notification/fr_fr.json) | 25 | [`0b5cde3`](https://github.com/timinc-cobble/cobblemon-spawn-notification/tree/0b5cde34f2/common/src/main/resources/assets/spawn_notification/lang), October 27, 2026 |
 | [Cobblemon RIze Tweaks](https://modrinth.com/mod/cobblemonrizetweaks) | [cobblemonrizetweaks/fr_fr.json](cobblemonrizetweaks/fr_fr.json) | 9 | [`2f29776`](https://github.com/RIze2kNight/cobblemonuitweaks-1.21.1/tree/2f297766e1/src/main/resources/assets/cobblemonrizetweaks/lang), February 7, 2026 |
@@ -20,7 +20,7 @@ Ready-to-use `fr_fr.json` files for add-ons that ship no French yet, or only par
 | [Cobblemon Trials Edition](https://modrinth.com/mod/cobblemon-trials-edition) | [cobblemontrialsedition/fr_fr.json](cobblemontrialsedition/fr_fr.json) | 101 | [`65352c1`](https://github.com/Lemenok/Cobblemon-Trials-Edition/tree/65352c1205/common/src/main/resources/assets/cobblemontrialsedition/lang), November 7, 2026 |
 | [Cobblemon Box Link](https://modrinth.com/mod/cobblemon-box-link) | [cobblemonboxlink/fr_fr.json](cobblemonboxlink/fr_fr.json) | 10 | [`92abeb1`](https://github.com/anabsolutesloth/cobblemonboxlink-multiloader/tree/92abeb1dc5/common/src/main/resources/assets/cobblemonboxlink/lang), January 22, 2026 |
 
-Last compared with the authors' repositories on December 25, 2026.
+Last compared with the authors' repositories and published versions on December 26, 2026.
 
 ## How they are made
 
