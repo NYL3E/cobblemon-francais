@@ -27,7 +27,7 @@ Last compared with the authors' repositories on December 25, 2026.
 - **The English file, line by line.** Same keys, same order, same indentation: only the values change, so the file is easy to compare with your `en_us.json`. In Raid Dens, the lines already translated by the author are untouched.
 - **The words of the game.** Pokémon terms are the ones of Cobblemon's own French file (Alpha is *Baron*, a held item is an *Objet tenu*), and the player is addressed with *vous*, as in Cobblemon.
 - **Checked by a program.** Placeholders, line breaks, color codes and leading spaces are compared with the English, and every character exists in the game's font.
-- **Written with an AI tool.** If a French player finds a line that sounds off, open an issue here and we will fix it.
+- **Written with an AI tool.** So on Modrinth, a mod that bundles one of these files has to tick the “Contains AI-generated content” disclosure ([rule 6.1](https://modrinth.com/legal/rules)). If you would rather not, link our free [resource pack](https://pokerayou.academy/guides/cobblemon-en-francais/) instead: it shows your mod in French, and your files stay as they are. A line sounds off? Open an issue here and we will fix it.
 
 A string changed in your mod since then? Open an issue, we will update the file.
 
