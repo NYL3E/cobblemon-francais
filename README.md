@@ -60,7 +60,8 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - [Calculer ses chances de capture](https://pokerayou.academy/outils/taux-de-capture/), et [les 46 recettes de Balls](https://pokerayou.academy/guides/poke-balls-noigrumes-cobblemon/), dont trois ont changé avec la 1.7
 - [Lire un rapport de plantage](https://pokerayou.academy/outils/rapport-de-plantage/) : quel mod a fait planter le jeu, et quoi faire. Rien n'est envoyé.
 - [Interroger ces données avec ton IA](https://pokerayou.academy/donnees/#ia) : Claude, Codex, Gemini CLI ou Cursor répondent d'après ces tables, avec un petit programme gratuit ([cobblemon-mcp](https://github.com/NYL3E/cobblemon-mcp)). Les noms français marchent.
-- [Tous les guides en français](https://pokerayou.academy/guides/)
+- [Avoir les 62 légendaires du mod Legendary Monuments](https://pokerayou.academy/guides/legendary-monuments/), étape par étape
+- [Le wiki Cobblemon en français](https://pokerayou.academy/guides/) : tous nos guides, avec une recherche par Pokémon, capacité, objet ou craft
 
 Données préparées par l'équipe de [PokéNyle](https://pokerayou.academy/), serveur Minecraft Cobblemon français, gratuit. Projet indépendant, non affilié à l'équipe de Cobblemon, à Mojang, à Nintendo ni à The Pokémon Company.
 
