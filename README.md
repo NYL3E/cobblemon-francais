@@ -52,6 +52,7 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - [Comment évolue chaque Pokémon](https://pokerayou.academy/guides/evolution-cobblemon/)
 - [Monter le bonheur d’un Pokémon](https://pokerayou.academy/guides/bonheur-cobblemon/) : baies, niveaux, temps, avec un calcul pour chacun des 905 Pokémon du mod
 - [Les 126 objets tenus](https://pokerayou.academy/guides/objets-tenus-cobblemon/) : ce que fait chacun, mesuré dans le moteur de combat de la 1.8.4, où le trouver et lesquels se perdent
+- [Monter de niveau vite](https://pokerayou.academy/guides/monter-de-niveau-cobblemon/) : qui battre à chaque niveau, le Multi Exp, les Bonbons Exp., avec un calculateur d’expérience pour les 905 Pokémon du mod
 - [Les 36 structures en images](https://pokerayou.academy/guides/structures-cobblemon/)
 - [Ce que lâche chaque Pokémon](https://pokerayou.academy/guides/butin-pokemon-cobblemon/)
 - [Les 51 habitats en images](https://pokerayou.academy/pokedex/habitats/)
