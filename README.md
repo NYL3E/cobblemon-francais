@@ -65,6 +65,7 @@ UTF-8, séparateur virgule · UTF-8, comma-separated.
 - [Interroger ces données avec ton IA](https://pokerayou.academy/donnees/#ia) : Claude, Codex, Gemini CLI ou Cursor répondent d'après ces tables, avec un petit programme gratuit ([cobblemon-mcp](https://github.com/NYL3E/cobblemon-mcp)). Les noms français marchent.
 - [Avoir les 62 légendaires du mod Legendary Monuments](https://pokerayou.academy/guides/legendary-monuments/), étape par étape
 - [Faire des raids avec le mod Cobblemon Raid Dens](https://pokerayou.academy/guides/raids-cobblemon/) : trouver un antre, les 942 boss, les récompenses, les commandes, et comment avoir des raids légendaires
+- [La liste des serveurs Cobblemon français](https://github.com/NYL3E/serveurs-cobblemon-francais) : adresse, compte demandé et installation de chacun, sans classement
 - [Le wiki Cobblemon en français](https://pokerayou.academy/guides/) : tous nos guides, avec une recherche par Pokémon, capacité, objet ou craft
 
 Données préparées par l'équipe de [PokéNyle](https://pokerayou.academy/), serveur Minecraft Cobblemon français, gratuit. Projet indépendant, non affilié à l'équipe de Cobblemon, à Mojang, à Nintendo ni à The Pokémon Company.
